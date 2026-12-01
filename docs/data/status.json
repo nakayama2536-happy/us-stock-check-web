@@ -3,18 +3,26 @@
   "app_version": "0.9.8",
   "app_state": "SHADOW",
   "app_state_ja": "Shadow検証中",
-  "run_state": "NO_CHANGE",
-  "us_trade_date": "2026-11-30",
-  "generated_at_jst": "2026-12-01T20:21:12+09:00",
-  "message": "新しい米国取引日の確定データはありません。",
+  "run_state": "HOLD",
+  "us_trade_date": "2026-12-01",
+  "generated_at_jst": "2026-12-02T04:38:27+09:00",
+  "message": "Shadow検証で確認事項があります。",
   "quality": {
-    "qc": "PASS",
+    "qc": "FAIL",
     "session": "REGULAR",
     "completeness": "5/5",
-    "source_crosscheck": "PASS",
+    "source_crosscheck": "FAIL",
     "trade_date_age_days": 1,
     "delivery_target_jst": "12:00"
   },
   "warnings": [],
-  "errors": []
+  "errors": [
+    "PLTR: close mismatch primary=168.39 independent=181.46 diff=13.07 rel=7.759%",
+    "LLY: close mismatch primary=1401.63 independent=1388.42 diff=13.21 rel=0.942%",
+    "BSY: close mismatch primary=41.95 independent=42.09 diff=0.14 rel=0.334%",
+    "MSTR: close mismatch primary=85.60 independent=85.96 diff=0.36 rel=0.421%",
+    "SOXL: close mismatch primary=42.61 independent=45.97 diff=3.36 rel=7.874%",
+    "('2026-12-01', 'PLTR', 'REGULAR'): OHLC relationship invalid",
+    "('2026-12-01', 'SOXL', 'REGULAR'): OHLC relationship invalid"
+  ]
 }
