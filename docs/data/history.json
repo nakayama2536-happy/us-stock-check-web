@@ -2,23 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-10-23T10:05:59+09:00",
-      "us_trade_date": "2026-10-22",
-      "run_state": "NO_CHANGE",
-      "source_crosscheck": "PENDING",
-      "warnings": [
-        "PLTR: independent close is not published for 2026-10-22.",
-        "LLY: independent close is not published for 2026-10-22.",
-        "BSY: independent close is not published for 2026-10-22.",
-        "MSTR: independent close is not published for 2026-10-22.",
-        "SOXL: independent close is not published for 2026-10-22.",
-        "BTC: market environment value for confirmed trade date 2026-10-22 is unavailable.",
-        "SOXX: market environment value for confirmed trade date 2026-10-22 is unavailable.",
-        "SMH: market environment value for confirmed trade date 2026-10-22 is unavailable."
-      ],
-      "errors": []
-    },
-    {
       "generated_at_jst": "2026-10-23T16:46:12+09:00",
       "us_trade_date": "2026-10-22",
       "run_state": "NO_CHANGE",
@@ -1188,6 +1171,20 @@
       "errors": [
         "PLTR: close mismatch primary=182.05 independent=182.80 diff=0.75 rel=0.415%",
         "SOXL: close mismatch primary=42.55 independent=42.33 diff=0.22 rel=0.517%",
+        "2026-12-02: missing tickers ['BSY', 'LLY']",
+        "Target date mismatch across tickers: ['2026-12-01', '2026-12-02']"
+      ]
+    },
+    {
+      "generated_at_jst": "2026-12-03T02:56:38+09:00",
+      "us_trade_date": "2026-12-02",
+      "run_state": "HOLD",
+      "source_crosscheck": "FAIL",
+      "warnings": [],
+      "errors": [
+        "PLTR: close mismatch primary=182.05 independent=183.93 diff=1.88 rel=1.030%",
+        "MSTR: close mismatch primary=84.59 independent=84.13 diff=0.46 rel=0.544%",
+        "SOXL: close mismatch primary=42.55 independent=43.98 diff=1.43 rel=3.361%",
         "2026-12-02: missing tickers ['BSY', 'LLY']",
         "Target date mismatch across tickers: ['2026-12-01', '2026-12-02']"
       ]

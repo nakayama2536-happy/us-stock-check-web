@@ -12,8 +12,9 @@
   "incident": {
     "level": "BLOCKED",
     "error_codes": [
-      "PLTR: close mismatch primary=182.05 independent=182.80 diff=0.75 rel=0.415%",
-      "SOXL: close mismatch primary=42.55 independent=42.33 diff=0.22 rel=0.517%",
+      "PLTR: close mismatch primary=182.05 independent=183.93 diff=1.88 rel=1.030%",
+      "MSTR: close mismatch primary=84.59 independent=84.13 diff=0.46 rel=0.544%",
+      "SOXL: close mismatch primary=42.55 independent=43.98 diff=1.43 rel=3.361%",
       "2026-12-02: missing tickers ['BSY', 'LLY']",
       "Target date mismatch across tickers: ['2026-12-01', '2026-12-02']"
     ]
@@ -139,6 +140,6 @@
   ],
   "timestamps": {
     "market_as_of": "2026-12-02",
-    "calculated_at": "2026-12-03T01:56:27+09:00"
+    "calculated_at": "2026-12-03T02:56:38+09:00"
   }
 }
