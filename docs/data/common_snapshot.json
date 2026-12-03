@@ -12,15 +12,14 @@
   "incident": {
     "level": "BLOCKED",
     "error_codes": [
-      "PLTR: close mismatch primary=182.05 independent=183.93 diff=1.88 rel=1.030%",
-      "MSTR: close mismatch primary=84.59 independent=84.13 diff=0.46 rel=0.544%",
-      "SOXL: close mismatch primary=42.55 independent=43.98 diff=1.43 rel=3.361%",
-      "2026-12-02: missing tickers ['BSY', 'LLY']",
-      "Target date mismatch across tickers: ['2026-12-01', '2026-12-02']"
+      "PLTR: close mismatch primary=182.69 independent=183.84 diff=1.15 rel=0.629%",
+      "LLY: close mismatch primary=1410.08 independent=1410.55 diff=0.47 rel=0.033%",
+      "BSY: close mismatch primary=43.49 independent=43.73 diff=0.24 rel=0.552%",
+      "MSTR: close mismatch primary=84.57 independent=83.97 diff=0.60 rel=0.709%"
     ]
   },
   "data_quality": {
-    "data_state": "STALE",
+    "data_state": "MISSING",
     "qc_state": "FAIL",
     "completeness_pct": 100.0,
     "source_crosscheck": "FAIL"
@@ -140,6 +139,6 @@
   ],
   "timestamps": {
     "market_as_of": "2026-12-02",
-    "calculated_at": "2026-12-03T02:56:38+09:00"
+    "calculated_at": "2026-12-03T09:45:35+09:00"
   }
 }
