@@ -4,8 +4,8 @@
   "app_state": "SHADOW",
   "app_state_ja": "Shadow検証中",
   "run_state": "HOLD",
-  "us_trade_date": "2026-12-02",
-  "generated_at_jst": "2026-12-03T09:45:35+09:00",
+  "us_trade_date": "2026-12-03",
+  "generated_at_jst": "2026-12-04T06:05:40+09:00",
   "message": "Shadow検証で確認事項があります。",
   "quality": {
     "qc": "PASS",
@@ -15,13 +15,9 @@
     "trade_date_age_days": 1,
     "delivery_target_jst": "12:00"
   },
-  "warnings": [
-    "BTC: market environment value for confirmed trade date 2026-12-02 is unavailable."
-  ],
+  "warnings": [],
   "errors": [
-    "PLTR: close mismatch primary=182.69 independent=183.84 diff=1.15 rel=0.629%",
-    "LLY: close mismatch primary=1410.08 independent=1410.55 diff=0.47 rel=0.033%",
-    "BSY: close mismatch primary=43.49 independent=43.73 diff=0.24 rel=0.552%",
-    "MSTR: close mismatch primary=84.57 independent=83.97 diff=0.60 rel=0.709%"
+    "LLY: close mismatch primary=1390.94 independent=1390.82 diff=0.12 rel=0.008%",
+    "SOXL: close mismatch primary=47.61 independent=47.69 diff=0.08 rel=0.158%"
   ]
 }
