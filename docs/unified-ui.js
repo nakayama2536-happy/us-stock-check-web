@@ -52,6 +52,48 @@
     }
     return {ok:true,commonOk,reason:null};
   }
+  // Managed HOLD is a distinct diagnostic view, not a successful current snapshot.
+  // Do not weaken validate(): dates must still match for the regular analysis view.
+  function validDay(value){
+    if(typeof value!=="string"||!DATE.test(value))return false;
+    const ms=Date.parse(value+"T00:00:00Z");
+    return Number.isFinite(ms)&&new Date(ms).toISOString().slice(0,10)===value;
+  }
+  function holdReport(status,market){
+    if(!status||status.schema_version!=="0.2"||status.app_state!=="SHADOW"||
+        status.run_state!=="HOLD"||!validDay(status.us_trade_date)||
+        typeof status.generated_at_jst!=="string"||
+        !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?\+09:00$/.test(status.generated_at_jst)||
+        !Number.isFinite(Date.parse(status.generated_at_jst)))return null;
+    const q=status.quality||{};
+    const stocks=market?.stocks;
+    let savedDate=null,reference=[];
+    // The producer retains an earlier market.json on HOLD. Only show a coherent
+    // older five-ticker set, explicitly as saved reference prices, never analysis.
+    if(market?.schema_version==="0.2"&&Array.isArray(stocks)&&stocks.length===TICKERS.length&&
+        TICKERS.every(t=>stocks.filter(s=>s&&s.ticker===t).length===1)&&
+        stocks.every(s=>validDay(s.trade_date)&&Number.isFinite(s.close)&&s.close>0)&&
+        stocks.every(s=>s.trade_date===stocks[0].trade_date)&&
+        stocks[0].trade_date<status.us_trade_date){
+      savedDate=stocks[0].trade_date;
+      reference=TICKERS.map(t=>({ticker:t,close:stocks.find(s=>s.ticker===t).close}));
+    }
+    const labels=(xs)=>Array.isArray(xs)?xs.filter(x=>typeof x==="string").map(x=>x.slice(0,500)):[];
+    const choice=(v,allowed)=>allowed.includes(v)?v:"未確認";
+    return {
+      attemptDate:status.us_trade_date,generatedAt:status.generated_at_jst,savedDate,reference,
+      qc:choice(q.qc,["PASS","FAIL","PENDING"]),
+      source:choice(q.source_crosscheck,["PASS","FAIL","PENDING"]),
+      completeness:typeof q.completeness==="string"&&/^[0-5]\/5$/.test(q.completeness)?q.completeness:"未確認",
+      errors:labels(status.errors),warnings:labels(status.warnings)
+    };
+  }
+  function holdReference(report){
+    if(!report.savedDate)return '<p>整合した過去の保存株価を確認できません。価格表示を停止しています。</p>';
+    return '<div class="unified-summary"><h3>前回保存株価（参考のみ）</h3>'+
+      '<p>保存基準日 '+escapeHTML(report.savedDate)+' ／ 今回の確認対象とは別の日付です。当日の確定値ではありません。</p>'+
+      '<div class="unified-rows">'+report.reference.map(s=>'<div class="quality-item"><span class="label">'+escapeHTML(s.ticker)+'</span><div class="quality-value">'+formatMoney(s.close)+'</div></div>').join("")+'</div></div>';
+  }
   function formatMoney(n){return "$"+Number(n).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
   function formatPct(n){return n===null||n===undefined?"—":(n>0?"+":"")+Number(n).toFixed(2)+"%";}
   function render(status,market,shortState){
@@ -83,5 +125,5 @@
     else if(age>4)notes.push("保存基準日は"+age+"暦日前です。新しい通常取引日の確定値とは限りません。");
     return notes.join(" ");
   }
-  return Object.freeze({TICKERS,escapeHTML,calendarAge,tokyoToday,validate,render,notice});
+  return Object.freeze({TICKERS,escapeHTML,calendarAge,tokyoToday,validate,render,notice,holdReport,holdReference});
 });
