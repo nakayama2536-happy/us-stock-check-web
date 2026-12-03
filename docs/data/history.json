@@ -2,23 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-10-24T10:15:12+09:00",
-      "us_trade_date": "2026-10-23",
-      "run_state": "NO_CHANGE",
-      "source_crosscheck": "PENDING",
-      "warnings": [
-        "PLTR: independent close is not published for 2026-10-23.",
-        "LLY: independent close is not published for 2026-10-23.",
-        "BSY: independent close is not published for 2026-10-23.",
-        "MSTR: independent close is not published for 2026-10-23.",
-        "SOXL: independent close is not published for 2026-10-23.",
-        "BTC: market environment value for confirmed trade date 2026-10-23 is unavailable.",
-        "SOXX: market environment value for confirmed trade date 2026-10-23 is unavailable.",
-        "SMH: market environment value for confirmed trade date 2026-10-23 is unavailable."
-      ],
-      "errors": []
-    },
-    {
       "generated_at_jst": "2026-10-24T16:28:20+09:00",
       "us_trade_date": "2026-10-23",
       "run_state": "NO_CHANGE",
@@ -1198,6 +1181,14 @@
         "LLY: close mismatch primary=1390.94 independent=1390.82 diff=0.12 rel=0.008%",
         "SOXL: close mismatch primary=47.61 independent=47.69 diff=0.08 rel=0.158%"
       ]
+    },
+    {
+      "generated_at_jst": "2026-12-04T06:54:54+09:00",
+      "us_trade_date": "2026-12-03",
+      "run_state": "NO_CHANGE",
+      "source_crosscheck": "PASS",
+      "warnings": [],
+      "errors": []
     }
   ]
 }

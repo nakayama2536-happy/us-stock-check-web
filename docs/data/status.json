@@ -3,21 +3,18 @@
   "app_version": "0.9.8",
   "app_state": "SHADOW",
   "app_state_ja": "Shadow検証中",
-  "run_state": "HOLD",
+  "run_state": "NO_CHANGE",
   "us_trade_date": "2026-12-03",
-  "generated_at_jst": "2026-12-04T06:05:40+09:00",
-  "message": "Shadow検証で確認事項があります。",
+  "generated_at_jst": "2026-12-04T06:54:54+09:00",
+  "message": "新しい米国取引日の確定データはありません。",
   "quality": {
     "qc": "PASS",
     "session": "REGULAR",
     "completeness": "5/5",
-    "source_crosscheck": "FAIL",
+    "source_crosscheck": "PASS",
     "trade_date_age_days": 1,
     "delivery_target_jst": "12:00"
   },
   "warnings": [],
-  "errors": [
-    "LLY: close mismatch primary=1390.94 independent=1390.82 diff=0.12 rel=0.008%",
-    "SOXL: close mismatch primary=47.61 independent=47.69 diff=0.08 rel=0.158%"
-  ]
+  "errors": []
 }
