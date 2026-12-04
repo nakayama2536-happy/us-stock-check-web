@@ -18,7 +18,7 @@
       "macd_signal": -4.6005,
       "levels": {
         "support20": 142.28,
-        "resistance20": 184.89,
+        "resistance20": 184.88,
         "ma50": 182.0,
         "ma200": 155.41,
         "low52": 106.37,
@@ -87,7 +87,7 @@
             "weight": 10,
             "score_pct": 50,
             "forward_pe": 78.85,
-            "peg_ratio": 1.35
+            "peg_ratio": 1.33
           },
           "price_confirmation": {
             "weight": 10,
@@ -107,7 +107,7 @@
         "volume_confirmation": {
           "weight": 5,
           "score_pct": 0,
-          "volume_ratio20": 0.65
+          "volume_ratio20": 0.66
         },
         "new_high_health": {
           "grade": "N/A",
@@ -120,7 +120,7 @@
           "fcf_growth_ttm_pct": 126.0,
           "operating_margin_ttm_pct": 45.64,
           "forward_pe": 78.85,
-          "peg_ratio": 1.35
+          "peg_ratio": 1.33
         },
         "fundamental_source": "StockAnalysis / S&P Global Market Intelligence",
         "fundamental_last_updated": "Nov 3, 2026",
@@ -822,7 +822,7 @@
             "weight": 10,
             "score_pct": 100,
             "forward_pe": 29.63,
-            "peg_ratio": 1.45
+            "peg_ratio": 1.43
           },
           "price_confirmation": {
             "weight": 10,
@@ -842,7 +842,7 @@
         "volume_confirmation": {
           "weight": 5,
           "score_pct": 25,
-          "volume_ratio20": 0.81
+          "volume_ratio20": 0.82
         },
         "new_high_health": {
           "grade": "N/A",
@@ -855,7 +855,7 @@
           "fcf_growth_ttm_pct": 112.05,
           "operating_margin_ttm_pct": 51.25,
           "forward_pe": 29.63,
-          "peg_ratio": 1.45
+          "peg_ratio": 1.43
         },
         "fundamental_source": "StockAnalysis / S&P Global Market Intelligence",
         "fundamental_last_updated": "Oct 29, 2026",
@@ -1569,7 +1569,7 @@
             "weight": 10,
             "score_pct": 75,
             "forward_pe": 28.68,
-            "peg_ratio": 2.21
+            "peg_ratio": 2.14
           },
           "price_confirmation": {
             "weight": 10,
@@ -1602,7 +1602,7 @@
           "fcf_growth_ttm_pct": 6.33,
           "operating_margin_ttm_pct": 26.4,
           "forward_pe": 28.68,
-          "peg_ratio": 2.21
+          "peg_ratio": 2.14
         },
         "fundamental_source": "StockAnalysis / S&P Global Market Intelligence",
         "fundamental_last_updated": "Nov 5, 2026",
@@ -2234,13 +2234,13 @@
       "macd": -15.0942,
       "macd_signal": -14.5313,
       "levels": {
-        "support20": 69.32,
+        "support20": 69.31,
         "resistance20": 141.17,
         "ma50": 128.24,
         "ma200": 129.76,
-        "low52": 69.32,
+        "low52": 69.31,
         "high52": 198.4,
-        "support_distance_pct": 2.37,
+        "support_distance_pct": 2.38,
         "resistance_distance_pct": 98.94,
         "range_position_pct": 2.3
       },
@@ -2733,128 +2733,6 @@
         {
           "date": "2026-12-03",
           "value": 5.076
-        }
-      ]
-    },
-    {
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "trade_date": "2026-12-03",
-      "value": 53494.84,
-      "change_pct": -9.13,
-      "source": "Yahoo Finance",
-      "history": [
-        {
-          "date": "2026-11-06",
-          "value": 75746.93
-        },
-        {
-          "date": "2026-11-07",
-          "value": 75747.58
-        },
-        {
-          "date": "2026-11-08",
-          "value": 74584.65
-        },
-        {
-          "date": "2026-11-09",
-          "value": 75223.15
-        },
-        {
-          "date": "2026-11-10",
-          "value": 73720.12
-        },
-        {
-          "date": "2026-11-11",
-          "value": 73964.47
-        },
-        {
-          "date": "2026-11-12",
-          "value": 71342.97
-        },
-        {
-          "date": "2026-11-13",
-          "value": 68249.27
-        },
-        {
-          "date": "2026-11-14",
-          "value": 64128.05
-        },
-        {
-          "date": "2026-11-15",
-          "value": 65305.06
-        },
-        {
-          "date": "2026-11-16",
-          "value": 64855.84
-        },
-        {
-          "date": "2026-11-17",
-          "value": 64893.95
-        },
-        {
-          "date": "2026-11-18",
-          "value": 62987.27
-        },
-        {
-          "date": "2026-11-19",
-          "value": 61901.82
-        },
-        {
-          "date": "2026-11-20",
-          "value": 58798.98
-        },
-        {
-          "date": "2026-11-21",
-          "value": 60094.09
-        },
-        {
-          "date": "2026-11-22",
-          "value": 61161.91
-        },
-        {
-          "date": "2026-11-23",
-          "value": 61210.98
-        },
-        {
-          "date": "2026-11-24",
-          "value": 59747.77
-        },
-        {
-          "date": "2026-11-25",
-          "value": 60378.2
-        },
-        {
-          "date": "2026-11-26",
-          "value": 60494.71
-        },
-        {
-          "date": "2026-11-27",
-          "value": 59866.37
-        },
-        {
-          "date": "2026-11-28",
-          "value": 59321.42
-        },
-        {
-          "date": "2026-11-29",
-          "value": 59959.48
-        },
-        {
-          "date": "2026-11-30",
-          "value": 59535.66
-        },
-        {
-          "date": "2026-12-01",
-          "value": 59621.58
-        },
-        {
-          "date": "2026-12-02",
-          "value": 58867.99
-        },
-        {
-          "date": "2026-12-03",
-          "value": 53494.84
         }
       ]
     },
