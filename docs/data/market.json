@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2",
-  "summary": "2026-12-04 のREGULAR確定値を取得し、5銘柄のテクニカル計算を完了しました。",
+  "summary": "2026-12-04 の確定値を維持しています。新しい米国取引日データはありません。",
   "stocks": [
     {
       "ticker": "PLTR",
@@ -1512,11 +1512,11 @@
       "structural_growth": {
         "ticker": "BSY",
         "status": "算定可能",
-        "score": 67.5,
+        "score": 68.8,
         "data_completeness_pct": 100,
         "required_completeness_pct": 70,
         "available_weight": 100,
-        "earned_points_on_available_axes": 67.5,
+        "earned_points_on_available_axes": 68.75,
         "axes": {
           "structural_growth_4y": {
             "weight": 20,
@@ -1577,7 +1577,7 @@
           },
           "volume_confirmation": {
             "weight": 5,
-            "score_pct": 0
+            "score_pct": 25
           }
         },
         "price_confirmation": {
@@ -1588,8 +1588,8 @@
         },
         "volume_confirmation": {
           "weight": 5,
-          "score_pct": 0,
-          "volume_ratio20": 0.68
+          "score_pct": 25,
+          "volume_ratio20": 0.8
         },
         "new_high_health": {
           "grade": "N/A",
