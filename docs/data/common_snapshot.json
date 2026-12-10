@@ -4,20 +4,25 @@
   "market": "US",
   "adapter_status": "PARALLEL_SHADOW",
   "market_state": {
-    "state": "CONFIRMED"
+    "state": "UNKNOWN"
   },
   "snapshot": {
     "state": "LAST_VALID"
   },
   "incident": {
-    "level": "NORMAL",
-    "error_codes": []
+    "level": "BLOCKED",
+    "error_codes": [
+      "LLY: close mismatch primary=1382.62 independent=1383.05 diff=0.43 rel=0.031%",
+      "BSY: close mismatch primary=40.62 independent=40.53 diff=0.09 rel=0.222%",
+      "MSTR: close mismatch primary=65.06 independent=65.22 diff=0.16 rel=0.246%",
+      "SOXL: close mismatch primary=33.10 independent=33.06 diff=0.04 rel=0.106%"
+    ]
   },
   "data_quality": {
-    "data_state": "FRESH",
-    "qc_state": "PASS",
+    "data_state": "MISSING",
+    "qc_state": "FAIL",
     "completeness_pct": 100.0,
-    "source_crosscheck": "PASS"
+    "source_crosscheck": "FAIL"
   },
   "decision_scope": "MULTI",
   "decision_items": [
@@ -133,7 +138,7 @@
     }
   ],
   "timestamps": {
-    "market_as_of": "2026-12-09",
-    "calculated_at": "2026-12-10T19:57:52+09:00"
+    "market_as_of": "2026-12-10",
+    "calculated_at": "2026-12-11T02:01:59+09:00"
   }
 }
