@@ -2,14 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-10-31T17:35:44+09:00",
-      "us_trade_date": "2026-10-30",
-      "run_state": "NO_CHANGE",
-      "source_crosscheck": "PASS",
-      "warnings": [],
-      "errors": []
-    },
-    {
       "generated_at_jst": "2026-11-01T09:17:52+09:00",
       "us_trade_date": "2026-10-30",
       "run_state": "NO_CHANGE",
@@ -1152,6 +1144,14 @@
         "MSTR: close mismatch primary=65.06 independent=65.22 diff=0.16 rel=0.246%",
         "SOXL: close mismatch primary=33.10 independent=33.06 diff=0.04 rel=0.106%"
       ]
+    },
+    {
+      "generated_at_jst": "2026-12-11T20:01:13+09:00",
+      "us_trade_date": "2026-12-10",
+      "run_state": "NORMAL",
+      "source_crosscheck": "PASS",
+      "warnings": [],
+      "errors": []
     }
   ]
 }
