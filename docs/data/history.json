@@ -2,14 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-11-01T10:38:48+09:00",
-      "us_trade_date": "2026-10-30",
-      "run_state": "NO_CHANGE",
-      "source_crosscheck": "PASS",
-      "warnings": [],
-      "errors": []
-    },
-    {
       "generated_at_jst": "2026-11-01T18:27:05+09:00",
       "us_trade_date": "2026-10-30",
       "run_state": "NO_CHANGE",
@@ -1152,6 +1144,17 @@
       "source_crosscheck": "PASS",
       "warnings": [],
       "errors": []
+    },
+    {
+      "generated_at_jst": "2026-12-12T03:26:36+09:00",
+      "us_trade_date": "2026-12-11",
+      "run_state": "HOLD",
+      "source_crosscheck": "FAIL",
+      "warnings": [],
+      "errors": [
+        "LLY: close mismatch primary=1379.09 independent=1379.72 diff=0.63 rel=0.046%",
+        "SOXL: close mismatch primary=34.46 independent=34.55 diff=0.09 rel=0.261%"
+      ]
     }
   ]
 }
