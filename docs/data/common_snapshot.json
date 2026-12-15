@@ -4,26 +4,20 @@
   "market": "US",
   "adapter_status": "PARALLEL_SHADOW",
   "market_state": {
-    "state": "UNKNOWN"
+    "state": "CONFIRMED"
   },
   "snapshot": {
-    "state": "LAST_VALID"
+    "state": "CURRENT"
   },
   "incident": {
-    "level": "BLOCKED",
-    "error_codes": [
-      "PLTR: close mismatch primary=179.80 independent=179.96 diff=0.16 rel=0.089%",
-      "LLY: close mismatch primary=1351.29 independent=1351.13 diff=0.16 rel=0.012%",
-      "BSY: close mismatch primary=39.65 independent=39.51 diff=0.14 rel=0.340%",
-      "MSTR: close mismatch primary=57.62 independent=57.48 diff=0.14 rel=0.243%",
-      "SOXL: close mismatch primary=31.70 independent=31.65 diff=0.05 rel=0.158%"
-    ]
+    "level": "NORMAL",
+    "error_codes": []
   },
   "data_quality": {
-    "data_state": "MISSING",
-    "qc_state": "FAIL",
+    "data_state": "FRESH",
+    "qc_state": "PASS",
     "completeness_pct": 100.0,
-    "source_crosscheck": "FAIL"
+    "source_crosscheck": "PASS"
   },
   "decision_scope": "MULTI",
   "decision_items": [
@@ -32,9 +26,9 @@
       "subject_type": "SECURITY",
       "subject_label": "Palantir Technologies",
       "ticker": "PLTR",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "mode": "SHADOW",
-      "phase": null,
+      "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
       "analysis_action": null,
       "formal_action": null,
@@ -54,9 +48,9 @@
       "subject_type": "SECURITY",
       "subject_label": "Eli Lilly",
       "ticker": "LLY",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "mode": "SHADOW",
-      "phase": null,
+      "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
       "analysis_action": null,
       "formal_action": null,
@@ -76,9 +70,9 @@
       "subject_type": "SECURITY",
       "subject_label": "Bentley Systems",
       "ticker": "BSY",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "mode": "SHADOW",
-      "phase": null,
+      "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
       "analysis_action": null,
       "formal_action": null,
@@ -98,9 +92,9 @@
       "subject_type": "SECURITY",
       "subject_label": "Strategy Inc.",
       "ticker": "MSTR",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "mode": "SHADOW",
-      "phase": null,
+      "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
       "analysis_action": null,
       "formal_action": null,
@@ -120,9 +114,9 @@
       "subject_type": "SECURITY",
       "subject_label": "Direxion Daily Semiconductor Bull 3X",
       "ticker": "SOXL",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "mode": "SHADOW",
-      "phase": null,
+      "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
       "analysis_action": null,
       "formal_action": null,
@@ -140,6 +134,6 @@
   ],
   "timestamps": {
     "market_as_of": "2026-12-15",
-    "calculated_at": "2026-12-16T01:19:10+09:00"
+    "calculated_at": "2026-12-16T06:54:54+09:00"
   }
 }

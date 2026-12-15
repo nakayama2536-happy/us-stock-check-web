@@ -2,19 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-11-05T11:58:01+09:00",
-      "us_trade_date": "2026-11-04",
-      "run_state": "HOLD",
-      "source_crosscheck": "FAIL",
-      "warnings": [
-        "BTC: market environment value for confirmed trade date 2026-11-04 is unavailable."
-      ],
-      "errors": [
-        "LLY: close mismatch primary=1417.57 independent=1417.99 diff=0.42 rel=0.030%",
-        "SOXL: close mismatch primary=66.75 independent=66.68 diff=0.07 rel=0.105%"
-      ]
-    },
-    {
       "generated_at_jst": "2026-11-05T18:40:24+09:00",
       "us_trade_date": "2026-11-04",
       "run_state": "NO_CHANGE",
@@ -1146,6 +1133,14 @@
         "MSTR: close mismatch primary=57.62 independent=57.48 diff=0.14 rel=0.243%",
         "SOXL: close mismatch primary=31.70 independent=31.65 diff=0.05 rel=0.158%"
       ]
+    },
+    {
+      "generated_at_jst": "2026-12-16T06:54:54+09:00",
+      "us_trade_date": "2026-12-15",
+      "run_state": "NORMAL",
+      "source_crosscheck": "PASS",
+      "warnings": [],
+      "errors": []
     }
   ]
 }
