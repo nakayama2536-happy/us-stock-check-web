@@ -2,23 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-11-06T10:42:21+09:00",
-      "us_trade_date": "2026-11-05",
-      "run_state": "NORMAL",
-      "source_crosscheck": "PENDING",
-      "warnings": [
-        "PLTR: independent close is not published for 2026-11-05.",
-        "LLY: independent close is not published for 2026-11-05.",
-        "BSY: independent close is not published for 2026-11-05.",
-        "MSTR: independent close is not published for 2026-11-05.",
-        "SOXL: independent close is not published for 2026-11-05.",
-        "BTC: market environment value for confirmed trade date 2026-11-05 is unavailable.",
-        "SOXX: market environment value for confirmed trade date 2026-11-05 is unavailable.",
-        "SMH: market environment value for confirmed trade date 2026-11-05 is unavailable."
-      ],
-      "errors": []
-    },
-    {
       "generated_at_jst": "2026-11-06T11:57:50+09:00",
       "us_trade_date": "2026-11-05",
       "run_state": "HOLD",
@@ -1141,6 +1124,27 @@
       "source_crosscheck": "PASS",
       "warnings": [
         "BTC: market environment value for confirmed trade date 2026-12-15 is unavailable."
+      ],
+      "errors": []
+    },
+    {
+      "generated_at_jst": "2026-12-16T18:34:24+09:00",
+      "us_trade_date": "2026-12-15",
+      "run_state": "NO_CHANGE",
+      "source_crosscheck": "PENDING",
+      "warnings": [
+        "PLTR: independent close is not published for 2026-12-15.",
+        "LLY: independent close is not published for 2026-12-15.",
+        "BSY: independent close is not published for 2026-12-15.",
+        "MSTR: independent close is not published for 2026-12-15.",
+        "SOXL: independent close is not published for 2026-12-15.",
+        "SPX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "NASDAQ: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "SOX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "VIX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "US10Y: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "SOXX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "SMH: market environment value for confirmed trade date 2026-12-15 is unavailable."
       ],
       "errors": []
     }

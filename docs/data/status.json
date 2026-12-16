@@ -5,18 +5,29 @@
   "app_state_ja": "Shadow検証中",
   "run_state": "NO_CHANGE",
   "us_trade_date": "2026-12-15",
-  "generated_at_jst": "2026-12-16T09:53:51+09:00",
-  "message": "新しい米国取引日の確定データはありません。",
+  "generated_at_jst": "2026-12-16T18:34:24+09:00",
+  "message": "新しい米国取引日の確定データはありません。 独立終値の一部は確認待ちです。",
   "quality": {
     "qc": "PASS",
     "session": "REGULAR",
     "completeness": "5/5",
-    "source_crosscheck": "PASS",
+    "source_crosscheck": "PENDING",
     "trade_date_age_days": 1,
     "delivery_target_jst": "12:00"
   },
   "warnings": [
-    "BTC: market environment value for confirmed trade date 2026-12-15 is unavailable."
+    "PLTR: independent close is not published for 2026-12-15.",
+    "LLY: independent close is not published for 2026-12-15.",
+    "BSY: independent close is not published for 2026-12-15.",
+    "MSTR: independent close is not published for 2026-12-15.",
+    "SOXL: independent close is not published for 2026-12-15.",
+    "SPX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+    "NASDAQ: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+    "SOX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+    "VIX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+    "US10Y: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+    "SOXX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+    "SMH: market environment value for confirmed trade date 2026-12-15 is unavailable."
   ],
   "errors": []
 }
