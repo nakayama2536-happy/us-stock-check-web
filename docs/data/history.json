@@ -2,18 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-11-06T11:57:50+09:00",
-      "us_trade_date": "2026-11-05",
-      "run_state": "HOLD",
-      "source_crosscheck": "FAIL",
-      "warnings": [
-        "BTC: market environment value for confirmed trade date 2026-11-05 is unavailable."
-      ],
-      "errors": [
-        "MSTR: close mismatch primary=129.45 independent=129.30 diff=0.15 rel=0.116%"
-      ]
-    },
-    {
       "generated_at_jst": "2026-11-06T18:34:54+09:00",
       "us_trade_date": "2026-11-05",
       "run_state": "NO_CHANGE",
@@ -1129,6 +1117,27 @@
     },
     {
       "generated_at_jst": "2026-12-16T18:34:24+09:00",
+      "us_trade_date": "2026-12-15",
+      "run_state": "NO_CHANGE",
+      "source_crosscheck": "PENDING",
+      "warnings": [
+        "PLTR: independent close is not published for 2026-12-15.",
+        "LLY: independent close is not published for 2026-12-15.",
+        "BSY: independent close is not published for 2026-12-15.",
+        "MSTR: independent close is not published for 2026-12-15.",
+        "SOXL: independent close is not published for 2026-12-15.",
+        "SPX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "NASDAQ: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "SOX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "VIX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "US10Y: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "SOXX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
+        "SMH: market environment value for confirmed trade date 2026-12-15 is unavailable."
+      ],
+      "errors": []
+    },
+    {
+      "generated_at_jst": "2026-12-16T19:00:42+09:00",
       "us_trade_date": "2026-12-15",
       "run_state": "NO_CHANGE",
       "source_crosscheck": "PENDING",
