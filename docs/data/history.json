@@ -2,14 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-11-06T18:34:54+09:00",
-      "us_trade_date": "2026-11-05",
-      "run_state": "NO_CHANGE",
-      "source_crosscheck": "PASS",
-      "warnings": [],
-      "errors": []
-    },
-    {
       "generated_at_jst": "2026-11-07T10:02:38+09:00",
       "us_trade_date": "2026-11-06",
       "run_state": "NORMAL",
@@ -1155,6 +1147,14 @@
         "SOXX: market environment value for confirmed trade date 2026-12-15 is unavailable.",
         "SMH: market environment value for confirmed trade date 2026-12-15 is unavailable."
       ],
+      "errors": []
+    },
+    {
+      "generated_at_jst": "2026-12-16T22:37:28+09:00",
+      "us_trade_date": "2026-12-15",
+      "run_state": "NO_CHANGE",
+      "source_crosscheck": "PASS",
+      "warnings": [],
       "errors": []
     }
   ]
