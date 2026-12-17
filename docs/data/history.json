@@ -2,14 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-11-07T17:58:47+09:00",
-      "us_trade_date": "2026-11-06",
-      "run_state": "NO_CHANGE",
-      "source_crosscheck": "PASS",
-      "warnings": [],
-      "errors": []
-    },
-    {
       "generated_at_jst": "2026-11-08T09:50:57+09:00",
       "us_trade_date": "2026-11-06",
       "run_state": "NO_CHANGE",
@@ -1150,6 +1142,14 @@
       "warnings": [
         "BTC: market environment value for confirmed trade date 2026-12-16 is unavailable."
       ],
+      "errors": []
+    },
+    {
+      "generated_at_jst": "2026-12-17T17:40:12+09:00",
+      "us_trade_date": "2026-12-16",
+      "run_state": "NO_CHANGE",
+      "source_crosscheck": "PASS",
+      "warnings": [],
       "errors": []
     }
   ]
