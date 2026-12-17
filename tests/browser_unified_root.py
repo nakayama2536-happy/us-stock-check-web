@@ -2,6 +2,7 @@
 from __future__ import annotations
 import json
 import shutil
+import subprocess
 from pathlib import Path
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from tempfile import TemporaryDirectory
@@ -12,6 +13,11 @@ from playwright.sync_api import sync_playwright, expect
 ROOT=Path(__file__).resolve().parents[1]
 DOCS=ROOT/"docs"
 PREFIX="/us-stock-check-web/"
+NORMAL_REV="f1a1b4b6cae0309db037a741245deb6a9727a699"
+HOLD_REV="7e319cae189b58590048974deef2aa5b9cd8f12c"
+FILES=("status.json","market.json","common_snapshot.json","history.json")
+def fixture(rev,name):
+    return json.loads(subprocess.check_output(["git","show",rev+":docs/data/"+name],cwd=ROOT))
 results=[]
 def check(name, condition):
     if not condition:
@@ -22,9 +28,10 @@ def check(name, condition):
 def main():
     output=ROOT/"test-output-unified"
     output.mkdir(exist_ok=True)
-    status=json.loads((DOCS/"data/status.json").read_text())
-    market=json.loads((DOCS/"data/market.json").read_text())
-    shadow={"bad_market":False}
+    normal={name:fixture(NORMAL_REV,name) for name in FILES}
+    hold={name:fixture(HOLD_REV,name) for name in FILES}
+    status=normal["status.json"];market=normal["market.json"]
+    shadow={"bad_market":False,"mode":"normal","fetch_error":False}
     class Handler(SimpleHTTPRequestHandler):
         def translate_path(self,url):
             p=urlparse(url).path
@@ -34,10 +41,14 @@ def main():
         def log_message(self,*args): pass
         def do_GET(self):
             pathname=urlparse(self.path).path
-            if shadow["bad_market"] and pathname==PREFIX+"data/market.json":
-                bad=json.loads((DOCS/"data/market.json").read_text())
-                bad["stocks"][0]["trade_date"]="2026-10-22"
-                payload=json.dumps(bad,ensure_ascii=False).encode()
+            if pathname.startswith(PREFIX+"data/") and pathname.rsplit("/",1)[-1] in FILES:
+                name=pathname.rsplit("/",1)[-1]
+                if shadow["fetch_error"] and name=="market.json":
+                    self.send_error(503);return
+                data=(hold if shadow["mode"]=="hold" else normal)[name]
+                if shadow["bad_market"] and name=="market.json":
+                    data=json.loads(json.dumps(data));data["stocks"][0]["trade_date"]="2026-10-22"
+                payload=json.dumps(data,ensure_ascii=False).encode()
                 self.send_response(200)
                 self.send_header("Content-Type","application/json")
                 self.send_header("Cache-Control","no-store")
@@ -95,14 +106,40 @@ def main():
             page.locator("#tabbtn-manage").click()
             page.locator("#refreshButton").click()
             expect(page.locator("#unifiedNotice")).to_be_visible()
-            expect(page.locator("#appState")).to_contain_text("読込エラー")
+            expect(page.locator("#appState")).to_contain_text("データ整合性エラー")
             check("mismatched refreshed market date fails closed", "整合" in page.locator("#unifiedNotice").inner_text())
             check("failed refresh retains prior safe reference content",page.locator("#digest").text_content()==baseline)
+            shadow["bad_market"]=False;shadow["mode"]="hold"
+            page.locator("#refreshButton").click()
+            expect(page.locator("#appState")).to_contain_text("更新保留")
+            check("managed HOLD is not a fetch error", "取得エラー" not in page.locator("#appState").inner_text())
+            check("global HOLD warning names older saved date and source FAIL", "2026/11/30" in page.locator("#unifiedNotice").inner_text() and "FAIL" in page.locator("#unifiedNotice").inner_text())
+            page.locator("#tabbtn-overview").click()
+            check("HOLD names both attempt date and saved reference date", "2026-12-03" in page.locator("#digest").inner_text() and "2026-11-30" in page.locator("#digest").inner_text())
+            check("HOLD suppresses normal analysis and action rows", page.locator("#digest .unified-row").count()==0 and "当日の確定値ではありません" in page.locator("#digest").inner_text())
+            page.screenshot(path=str(output/"root-hold-390.png"),full_page=True)
+            page.locator("#tabbtn-quality").click()
+            check("HOLD explains actual source mismatch in quality tab", all(x in page.locator("#notices").inner_text() for x in ["独立終値の不一致","LLY","SOXL"]))
+            check("quality retains current attempted date separately", "2026-12-03" in page.locator("#quality").inner_text() and "2026/11/30" in page.locator("#quality").inner_text())
+            cold=browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True)
+            p2=cold.new_page();p2.on("pageerror",lambda err:errors.append(str(err)));p2.goto(url)
+            expect(p2.locator("#appState")).to_contain_text("更新保留")
+            check("cold start with captured HOLD still renders explicit stale reference", "前回保存株価（参考のみ）" in p2.locator("#digest").inner_text())
+            cold.close()
+            shadow["mode"]="normal"
+            page.locator("#tabbtn-manage").click()
+            page.locator("#refreshButton").click()
+            expect(page.locator(".unified-row")).to_have_count(5)
+            check("normal recovery restores coherent analysis and header", page.locator("#tradeDate").inner_text()=="2026/10/27" and "取引日" in page.locator("#tradeDate").locator("..").inner_text() and "保留" not in page.locator("#appState").inner_text())
+            shadow["fetch_error"]=True
+            page.locator("#refreshButton").click()
+            expect(page.locator("#appState")).to_contain_text("JSON取得エラー")
+            check("actual HTTP failure is distinct from managed HOLD and integrity error", "JSON取得エラー" in page.locator("#quality").text_content())
             check("no uncaught browser exceptions",not errors)
             context.close();browser.close()
     finally:
         server.shutdown();server.server_close()
-    report={"screenshots":["root-first-view-390.png","root-overview-390-full.png","root-landscape-844.png"],"schema":"us-unified-root-candidate-test/1","source":"Public docs/data saved snapshot", "source_market_day":status["us_trade_date"],"generated_at_jst":status["generated_at_jst"],"checks":results,"passed":len(results),"published":False,"device_pass":False,"trading_engine_added":False,"root_migration_performed":False,"actual_user_records_tested":False}
+    report={"screenshots":["root-first-view-390.png","root-overview-390-full.png","root-landscape-844.png"],"schema":"us-unified-root-candidate-test/1","source":"pinned historical Public fixtures (not current market evidence)", "normal_fixture_revision":NORMAL_REV, "hold_fixture_revision":HOLD_REV, "source_market_day":status["us_trade_date"],"generated_at_jst":status["generated_at_jst"],"checks":results,"passed":len(results),"published":False,"device_pass":False,"trading_engine_added":False,"root_migration_performed":False,"actual_user_records_tested":False}
     (output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     print("UNIFIED ROOT REPORT:",json.dumps(report,ensure_ascii=False))
 if __name__=="__main__":main()

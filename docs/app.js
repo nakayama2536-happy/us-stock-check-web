@@ -621,6 +621,8 @@ function parseNotice(message,severity){
   if(m)return {kind:"independent",subject:m[1],date:m[2],severity};
   m=text.match(/^([A-Z0-9.^-]+): market environment value for confirmed trade date (\d{4}-\d{2}-\d{2}) is unavailable\.$/);
   if(m)return {kind:"market",subject:m[1],date:m[2],severity};
+  m=text.match(/^([A-Z0-9.^-]+): close mismatch primary=([0-9.]+) independent=([0-9.]+) diff=([0-9.]+) rel=([0-9.]+)%$/);
+  if(m)return {kind:"mismatch",subject:m[1],primary:m[2],independent:m[3],diff:m[4],rel:m[5],severity};
   return {kind:"other",message:text,severity};
 }
 function renderNotices(status){
@@ -637,6 +639,7 @@ function renderNotices(status){
 
   const independent=issues.filter(x=>x.kind==="independent");
   const market=issues.filter(x=>x.kind==="market");
+  const mismatch=issues.filter(x=>x.kind==="mismatch");
   const other=issues.filter(x=>x.kind==="other");
   const blocks=[];
 
@@ -658,8 +661,13 @@ function renderNotices(status){
       <div class="notice-remedy"><b>対応</b> 個別株の確定終値は変更せず、次回自動確認で参考値を再取得します。</div>
     </div>`);
   }
+  if(mismatch.length){
+    blocks.push('<div class="notice-group is-error"><div class="notice-group-head"><b>独立終値の不一致</b><span>'+mismatch.length+'件</span></div>'+
+      mismatch.map(x=>'<p>'+window.USUnified.escapeHTML(x.subject)+'：主 USD '+x.primary+' / 独立 USD '+x.independent+' / 差 USD '+x.diff+' ('+x.rel+'%)</p>').join("")+
+      '<div class="notice-remedy"><b>対応</b> 今回の価格を採用せず、次回取得で照合します。</div></div>');
+  }
   other.forEach(x=>blocks.push(`<div class="notice-group ${x.severity==="error"?"is-error":""}">
-    <div class="notice-group-head"><b>追加確認</b></div><p>${fmt(x.message)}</p>
+    <div class="notice-group-head"><b>追加確認</b></div><p>${window.USUnified.escapeHTML(x.message)}</p>
   </div>`));
 
   target.innerHTML=`
@@ -671,6 +679,46 @@ function renderNotices(status){
   section.classList.remove("hidden");
 }
 
+function renderManagedHold(status,report,unified){
+  $("version").textContent="v"+fmt(status.app_version);
+  $("stateBox").className="status-box "+stateClass("HOLD");
+  $("appState").textContent="検証運用中 / 更新保留（HOLD）";
+  $("tradeDate").textContent=dateOnly(report.attemptDate);
+  $("tradeDate").parentElement.querySelector("span").textContent="今回確認日（米国）";
+  $("updatedAt").textContent=jst(report.generatedAt);
+  $("updatedAt").parentElement.querySelector("span").textContent="保留判定時刻";
+  renderRecheckSchedule();
+  const saved=report.savedDate?dateOnly(report.savedDate):"確認不能";
+  const age=report.savedDate?unified.calendarAge(report.savedDate,unified.tokyoToday()):null;
+  const warning="今回の更新は保留中です（独立出典照合 "+report.source+"）。保存株価日 "+saved+
+    (age!==null&&age>=0?"（"+age+"暦日前）":"")+"。当日の確定値・正式売買判断ではありません。";
+  $("unifiedNotice").textContent=warning;
+  $("unifiedNotice").hidden=false;
+  $("digest").classList.remove("muted");
+  $("digest").innerHTML='<div class="unified-summary"><h3>今回の更新は保留（HOLD）</h3>'+
+    '<p>今回確認日 '+unified.escapeHTML(report.attemptDate)+' ／ 独立出典照合 '+unified.escapeHTML(report.source)+'</p>'+
+    '<p>当日の価格・分析は採用していません。理由は品質タブで確認できます。</p></div>'+unified.holdReference(report);
+  $("stocks").innerHTML='<div class="card">'+unified.holdReference(report)+'<p>今回の銘柄別分析・売買参考状態は表示しません。</p></div>';
+  $("market").textContent="更新保留中のため、今回の市場環境分析は表示しません。";
+  renderMarketCharts([]);
+  $("modelValidation").classList.add("muted");
+  $("modelValidation").textContent="今回の更新は保留中です。新しいモデル評価は表示しません。";
+  renderCommonDigest(null);
+  $("commonSection").classList.remove("hidden");
+  $("commonDigest").textContent="SHADOW・更新保留中：正式売買判断なし。今回のCommonデータを正常な判断として使用しません。";
+  $("quality").innerHTML='<div class="quality-grid">'+
+    '<div class="quality-item"><span class="label">実行状態</span><div class="quality-value">'+badge("HOLD")+'</div></div>'+
+    '<div class="quality-item"><span class="label">今回確認日（米国）</span><div class="quality-value">'+unified.escapeHTML(report.attemptDate)+'</div></div>'+
+    '<div class="quality-item"><span class="label">保存株価基準日（参考）</span><div class="quality-value">'+unified.escapeHTML(saved)+'</div></div>'+
+    '<div class="quality-item"><span class="label">OHLCV品質</span><div class="quality-value">'+unified.escapeHTML(report.qc)+'</div></div>'+
+    '<div class="quality-item"><span class="label">取得件数（今回）</span><div class="quality-value">'+unified.escapeHTML(report.completeness)+'</div></div>'+
+    '<div class="quality-item"><span class="label">独立出典照合</span><div class="quality-value">'+unified.escapeHTML(report.source)+'</div></div></div>'+
+    '<p>取得件数・OHLCV形式のPASSは確定終値の採用を意味しません。</p>';
+  renderNotices({errors:report.errors,warnings:report.warnings});
+  const note=$("refreshNote");
+  if(note)note.textContent="公開データの保留判定を取得："+jst(report.generatedAt)+"。再読込だけでは保留を解除できません。";
+}
+
 async function main(options={}){
   const button=$("refreshButton");
   const note=$("refreshNote");
@@ -679,6 +727,7 @@ async function main(options={}){
     button.classList.add("refreshing");
     note.textContent="最新の公開データを確認しています…";
   }
+  let phase="fetch";
   try{
     const [status,market,common]=await Promise.all([
       getJSON("./data/status.json"),
@@ -686,10 +735,19 @@ async function main(options={}){
       getJSON("./data/common_snapshot.json").catch(()=>null)
     ]);
 
+    phase="integrity";
     const unified=window.USUnified;
     if(!unified)throw new Error("統合表示プログラムを読み込めません。");
+    if(status?.run_state==="HOLD"){
+      const report=unified.holdReport(status,market);
+      if(!report)throw new Error("保留判定情報の形式が確認できません。");
+      phase="render";
+      renderManagedHold(status,report,unified);
+      return;
+    }
     const contract=unified.validate(status,market,common);
     if(!contract.ok)throw new Error(contract.reason);
+    phase="render";
     $("version").textContent="v"+fmt(status.app_version);
 
     const stateBox=$("stateBox");
@@ -697,6 +755,8 @@ async function main(options={}){
     $("appState").innerHTML=
       `${appModeLabel(status.app_state,status.app_state_ja)} <small style="font-size:.72em;opacity:.78">/ ${stateLabel(status.run_state)}</small>`;
 
+    $("tradeDate").parentElement.querySelector("span").textContent="取引日";
+    $("updatedAt").parentElement.querySelector("span").textContent="更新";
     $("tradeDate").textContent=dateOnly(status.us_trade_date);
     $("updatedAt").textContent=jst(status.generated_at_jst);
     renderRecheckSchedule();
@@ -738,10 +798,10 @@ async function main(options={}){
   }catch(e){
     const alert=$("unifiedNotice");
     if(alert){alert.hidden=false;alert.textContent="新しい公開データを確認できません。前回表示は参考用です。 "+String(e.message||"読込エラー");}
-    $("appState").textContent="読込エラー";
-    if(note) note.textContent=e.message;
-    $("quality").textContent="JSONの取得に失敗しました。";
-    if(options.manual&&note) note.textContent="取得に失敗しました。通信状態を確認してください。";
+    const failure=phase==="fetch"?"JSON取得エラー":phase==="integrity"?"データ整合性エラー":"表示確認エラー";
+    $("appState").textContent=failure;
+    if(note) note.textContent=failure+"：前回表示は参考用です。";
+    $("quality").textContent=failure+"。最新値として採用していません。";
   }finally{
     if(options.manual&&button){
       button.disabled=false;

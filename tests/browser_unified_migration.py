@@ -49,6 +49,13 @@ def main():
         work=Path(dir)
         previous=work/"old";unified=work/"unified"
         shutil.copytree(ROOT/"docs",previous);shutil.copytree(ROOT/"docs",unified)
+        # Isolate migration behavior from the current live market quality state.
+        # These are historical coherent Public fixtures, not current market evidence.
+        fixture_rev="f1a1b4b6cae0309db037a741245deb6a9727a699"
+        for name in ["status.json","market.json","common_snapshot.json","history.json"]:
+            raw=subprocess.check_output(["git","show",fixture_rev+":docs/data/"+name],cwd=ROOT)
+            for target in [previous,unified]:
+                (target/"data"/name).write_bytes(raw)
         for name in ["index.html","style.css","app.js"]:
             (previous/name).write_bytes(old_file("docs/"+name))
         state={"root":previous}
@@ -108,7 +115,7 @@ def main():
                 context.close();browser.close()
         finally:
             server.shutdown();server.server_close()
-    report={"kind":"UNPUBLISHED_ROOT_MIGRATION_BROWSER_TEST","checks":checks,"passed":len(checks),"root_live_deployed":False,"iphone_tested":False,"user_records_tested":False,"source_revision":OLD_REV}
+    report={"kind":"UNPUBLISHED_ROOT_MIGRATION_BROWSER_TEST","checks":checks,"passed":len(checks),"root_live_deployed":False,"iphone_tested":False,"user_records_tested":False,"source_revision":OLD_REV,"normal_fixture_revision":"f1a1b4b6cae0309db037a741245deb6a9727a699"}
     (evidence/"migration-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     print("ROOT MIGRATION RESULT:",json.dumps(report,ensure_ascii=False))
 if __name__=="__main__":main()
