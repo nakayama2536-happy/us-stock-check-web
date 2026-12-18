@@ -1,40 +1,40 @@
 {
   "schema_version": "0.2",
-  "summary": "2026-12-16 の確定値を維持しています。新しい米国取引日データはありません。",
+  "summary": "2026-12-17 のREGULAR確定値を取得し、5銘柄のテクニカル計算を完了しました。",
   "stocks": [
     {
       "ticker": "PLTR",
       "name": "Palantir Technologies",
-      "trade_date": "2026-12-16",
-      "close": 182.96,
-      "change_pct": 2.81,
+      "trade_date": "2026-12-17",
+      "close": 194.8,
+      "change_pct": 6.47,
       "trend": "上昇",
       "macd_state": "強気",
-      "rsi14": 55.6,
+      "rsi14": 63.0,
       "ma_state": "50MA > 200MA",
-      "ma50": 180.43,
-      "ma200": 157.39,
-      "macd": 2.0669,
-      "macd_signal": 0.9037,
+      "ma50": 180.45,
+      "ma200": 157.6,
+      "macd": 3.2177,
+      "macd_signal": 1.3665,
       "levels": {
         "support20": 142.28,
-        "resistance20": 192.22,
-        "ma50": 180.43,
-        "ma200": 157.39,
+        "resistance20": 195.95,
+        "ma50": 180.45,
+        "ma200": 157.6,
         "low52": 106.37,
         "high52": 212.94,
-        "support_distance_pct": 28.59,
-        "resistance_distance_pct": 5.06,
-        "range_position_pct": 81.5
+        "support_distance_pct": 36.91,
+        "resistance_distance_pct": 0.59,
+        "range_position_pct": 97.9
       },
       "structural_growth": {
         "ticker": "PLTR",
         "status": "算定可能",
-        "score": 87.5,
+        "score": 88.8,
         "data_completeness_pct": 100,
         "required_completeness_pct": 70,
         "available_weight": 100,
-        "earned_points_on_available_axes": 87.5,
+        "earned_points_on_available_axes": 88.75,
         "axes": {
           "structural_growth_4y": {
             "weight": 20,
@@ -86,8 +86,8 @@
           "valuation_reasonableness": {
             "weight": 10,
             "score_pct": 50,
-            "forward_pe": 79.36,
-            "peg_ratio": 1.34
+            "forward_pe": 84.5,
+            "peg_ratio": 1.43
           },
           "price_confirmation": {
             "weight": 10,
@@ -95,23 +95,23 @@
           },
           "volume_confirmation": {
             "weight": 5,
-            "score_pct": 25
+            "score_pct": 50
           }
         },
         "price_confirmation": {
           "weight": 10,
           "score_pct": 100,
           "trend": "上昇",
-          "distance_to_52w_high_pct": 16.39
+          "distance_to_52w_high_pct": 9.31
         },
         "volume_confirmation": {
           "weight": 5,
-          "score_pct": 25,
-          "volume_ratio20": 0.88
+          "score_pct": 50,
+          "volume_ratio20": 1.02
         },
         "new_high_health": {
           "grade": "N/A",
-          "distance_to_52w_high_pct": 16.39,
+          "distance_to_52w_high_pct": 9.31,
           "basis": "52週高値から5%超離れており、新高値局面ではない"
         },
         "fundamentals": {
@@ -119,8 +119,8 @@
           "eps_growth_ttm_pct": 228.81,
           "fcf_growth_ttm_pct": 126.0,
           "operating_margin_ttm_pct": 45.64,
-          "forward_pe": 79.36,
-          "peg_ratio": 1.34
+          "forward_pe": 84.5,
+          "peg_ratio": 1.43
         },
         "fundamental_source": "StockAnalysis / S&P Global Market Intelligence",
         "fundamental_last_updated": "Nov 3, 2026",
@@ -163,19 +163,19 @@
         "method": "Proxy V1: current fundamental/competitive axes held constant; historical price and volume axes recomputed monthly. Look-ahead bias remains, so results are diagnostic only.",
         "lookahead_bias": true,
         "point_in_time_ready": false,
-        "history_start": "2021-12-17",
-        "history_end": "2026-12-16",
+        "history_start": "2021-12-20",
+        "history_end": "2026-12-17",
         "observations": 50,
         "buckets": {
           "HIGH": {
             "observations": 50,
-            "avg_forward_21d_pct": 8.23,
-            "positive_rate_21d_pct": 56.0,
-            "avg_forward_63d_pct": 27.11,
+            "avg_forward_21d_pct": 7.91,
+            "positive_rate_21d_pct": 58.0,
+            "avg_forward_63d_pct": 26.29,
             "positive_rate_63d_pct": 77.1,
-            "avg_forward_126d_pct": 64.66,
+            "avg_forward_126d_pct": 63.9,
             "positive_rate_126d_pct": 82.2,
-            "avg_max_drawdown_63d_pct": -14.63
+            "avg_max_drawdown_63d_pct": -14.42
           },
           "MID": {
             "observations": 0,
@@ -200,268 +200,268 @@
         },
         "records": [
           {
-            "date": "2024-12-06",
-            "proxy_score": 88.8,
+            "date": "2024-12-09",
+            "proxy_score": 91.2,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -10.62,
-              "63d": 9.58,
-              "126d": 78.66
+              "21d": -7.18,
+              "63d": 9.88,
+              "126d": 86.57
             },
-            "max_drawdown_63d_pct": -16.95
+            "max_drawdown_63d_pct": -12.5
           },
           {
-            "date": "2025-01-08",
+            "date": "2025-01-10",
             "proxy_score": 87.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 70.97,
-              "63d": 29.84,
-              "126d": 118.6
+              "21d": 67.44,
+              "63d": 31.65,
+              "126d": 120.9
             },
-            "max_drawdown_63d_pct": -7.08
+            "max_drawdown_63d_pct": -5.74
           },
           {
-            "date": "2025-02-10",
+            "date": "2025-02-11",
             "proxy_score": 88.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -28.29,
-              "63d": 1.55,
-              "126d": 60.28
+              "21d": -29.3,
+              "63d": 13.75,
+              "126d": 63.71
             },
-            "max_drawdown_63d_pct": -43.32
+            "max_drawdown_63d_pct": -41.29
           },
           {
-            "date": "2025-03-12",
+            "date": "2025-03-13",
             "proxy_score": 82.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 5.91,
-              "63d": 63.05,
-              "126d": 96.49
+              "21d": 11.22,
+              "63d": 69.79,
+              "126d": 115.31
             },
-            "max_drawdown_63d_pct": -20.96
+            "max_drawdown_63d_pct": -16.96
           },
           {
-            "date": "2025-04-10",
-            "proxy_score": 83.8,
+            "date": "2025-04-11",
+            "proxy_score": 82.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 33.72,
-              "63d": 68.36,
-              "126d": 98.04
-            },
-            "max_drawdown_63d_pct": -3.52
-          },
-          {
-            "date": "2025-05-12",
-            "proxy_score": 87.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 15.14,
-              "63d": 57.83,
-              "126d": 63.44
+              "21d": 44.66,
+              "63d": 67.79,
+              "126d": 100.12
             },
             "max_drawdown_63d_pct": 0.0
           },
           {
-            "date": "2025-06-11",
-            "proxy_score": 88.8,
+            "date": "2025-05-13",
+            "proxy_score": 90.0,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 9.36,
-              "63d": 20.51,
-              "126d": 37.77
+              "21d": 5.53,
+              "63d": 43.93,
+              "126d": 49.07
             },
-            "max_drawdown_63d_pct": -5.78
+            "max_drawdown_63d_pct": -7.16
           },
           {
-            "date": "2025-07-14",
-            "proxy_score": 88.8,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 25.36,
-              "63d": 17.63,
-              "126d": 20.29
-            },
-            "max_drawdown_63d_pct": -4.57
-          },
-          {
-            "date": "2025-08-12",
-            "proxy_score": 87.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -12.09,
-              "63d": 3.55,
-              "126d": -27.43
-            },
-            "max_drawdown_63d_pct": -23.87
-          },
-          {
-            "date": "2025-09-11",
+            "date": "2025-06-12",
             "proxy_score": 86.2,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 6.74,
-              "63d": 14.33,
-              "126d": -8.16
+              "21d": 9.9,
+              "63d": 26.81,
+              "126d": 38.72
             },
-            "max_drawdown_63d_pct": -10.22
+            "max_drawdown_63d_pct": -4.94
           },
           {
-            "date": "2025-10-10",
+            "date": "2025-07-15",
+            "proxy_score": 86.2,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 24.09,
+              "63d": 19.27,
+              "126d": 20.45
+            },
+            "max_drawdown_63d_pct": -4.2
+          },
+          {
+            "date": "2025-08-13",
             "proxy_score": 87.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 10.36,
-              "63d": 2.26,
-              "126d": -22.65
+              "21d": -7.02,
+              "63d": 3.57,
+              "126d": -29.96
             },
-            "max_drawdown_63d_pct": -15.89
+            "max_drawdown_63d_pct": -22.8
           },
           {
-            "date": "2025-11-10",
-            "proxy_score": 91.2,
+            "date": "2025-09-12",
+            "proxy_score": 86.2,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -2.94,
-              "63d": -29.92,
-              "126d": -32.83
+              "21d": 3.37,
+              "63d": 9.4,
+              "126d": -10.91
+            },
+            "max_drawdown_63d_pct": -13.92
+          },
+          {
+            "date": "2025-10-13",
+            "proxy_score": 86.2,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 7.76,
+              "63d": 0.99,
+              "126d": -19.78
+            },
+            "max_drawdown_63d_pct": -16.73
+          },
+          {
+            "date": "2025-11-11",
+            "proxy_score": 87.5,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": -1.79,
+              "63d": -32.38,
+              "126d": -29.97
             },
             "max_drawdown_63d_pct": -33.72
           },
           {
-            "date": "2025-12-10",
-            "proxy_score": 90.0,
+            "date": "2025-12-11",
+            "proxy_score": 87.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -4.52,
-              "63d": -19.67,
-              "126d": -31.89
+              "21d": -4.58,
+              "63d": -18.57,
+              "126d": -28.17
             },
-            "max_drawdown_63d_pct": -32.82
+            "max_drawdown_63d_pct": -32.69
           },
           {
-            "date": "2026-01-12",
+            "date": "2026-01-13",
+            "proxy_score": 81.2,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": -27.84,
+              "63d": -20.57,
+              "126d": -24.88
+            },
+            "max_drawdown_63d_pct": -31.45
+          },
+          {
+            "date": "2026-02-12",
             "proxy_score": 82.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -24.37,
-              "63d": -24.36,
-              "126d": -25.44
+              "21d": 18.27,
+              "63d": 3.56,
+              "126d": 34.78
             },
-            "max_drawdown_63d_pct": -31.62
+            "max_drawdown_63d_pct": -4.99
           },
           {
-            "date": "2026-02-11",
-            "proxy_score": 80.0,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 11.25,
-              "63d": -4.15,
-              "126d": 31.94
-            },
-            "max_drawdown_63d_pct": -9.58
-          },
-          {
-            "date": "2026-03-13",
+            "date": "2026-03-16",
             "proxy_score": 76.2,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -10.1,
-              "63d": -15.21,
-              "126d": 14.81
+              "21d": -6.92,
+              "63d": -11.79,
+              "126d": 12.99
             },
-            "max_drawdown_63d_pct": -18.73
+            "max_drawdown_63d_pct": -19.67
           },
           {
-            "date": "2026-04-14",
-            "proxy_score": 78.8,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -4.16,
-              "63d": -1.43,
-              "126d": 53.77
-            },
-            "max_drawdown_63d_pct": -21.61
-          },
-          {
-            "date": "2026-05-13",
-            "proxy_score": 80.0,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -1.58,
-              "63d": 37.65,
-              "126d": 32.56
-            },
-            "max_drawdown_63d_pct": -18.21
-          },
-          {
-            "date": "2026-06-12",
+            "date": "2026-04-15",
             "proxy_score": 77.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 4.51,
-              "63d": 35.41,
-              "126d": 40.5
+              "21d": -5.92,
+              "63d": -5.42,
+              "126d": 41.38
             },
-            "max_drawdown_63d_pct": -16.89
+            "max_drawdown_63d_pct": -25.17
           },
           {
-            "date": "2026-07-15",
+            "date": "2026-05-14",
+            "proxy_score": 77.5,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 0.73,
+              "63d": 30.14,
+              "126d": 28.3
+            },
+            "max_drawdown_63d_pct": -20.46
+          },
+          {
+            "date": "2026-06-15",
             "proxy_score": 78.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 33.83,
-              "63d": 56.0,
-              "126d": null
+              "21d": -0.2,
+              "63d": 28.1,
+              "126d": 30.57
             },
-            "max_drawdown_63d_pct": -11.86
+            "max_drawdown_63d_pct": -21.04
           },
           {
-            "date": "2026-08-13",
+            "date": "2026-07-16",
+            "proxy_score": 78.8,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 29.46,
+              "63d": 49.49,
+              "126d": null
+            },
+            "max_drawdown_63d_pct": -12.31
+          },
+          {
+            "date": "2026-08-14",
             "proxy_score": 81.2,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -3.18,
-              "63d": -3.69,
+              "21d": -0.85,
+              "63d": -1.41,
               "126d": null
             },
-            "max_drawdown_63d_pct": -14.75
+            "max_drawdown_63d_pct": -12.32
           },
           {
-            "date": "2026-09-14",
+            "date": "2026-09-15",
             "proxy_score": 88.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 20.4,
-              "63d": 3.76,
+              "21d": 16.46,
+              "63d": 1.93,
               "126d": null
             },
-            "max_drawdown_63d_pct": -17.9
+            "max_drawdown_63d_pct": -17.55
           },
           {
-            "date": "2026-10-13",
-            "proxy_score": 86.2,
+            "date": "2026-10-14",
+            "proxy_score": 88.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -17.38,
+              "21d": -14.62,
               "63d": null,
               "126d": null
             },
-            "max_drawdown_63d_pct": -31.82
+            "max_drawdown_63d_pct": -29.2
           },
           {
-            "date": "2026-11-11",
+            "date": "2026-11-12",
             "proxy_score": 81.2,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 4.31,
+              "21d": 2.51,
               "63d": null,
               "126d": null
             },
-            "max_drawdown_63d_pct": -17.47
+            "max_drawdown_63d_pct": -17.08
           }
         ]
       },
@@ -566,7 +566,7 @@
           "status": "REVIEW_DUE",
           "latest_period": "2026-Q2",
           "latest_available_from": "2026-08-03",
-          "days_since_latest": 136,
+          "days_since_latest": 137,
           "review_after_days": 100,
           "review_due": true
         }
@@ -740,36 +740,36 @@
     {
       "ticker": "LLY",
       "name": "Eli Lilly",
-      "trade_date": "2026-12-16",
-      "close": 1331.11,
-      "change_pct": -1.21,
+      "trade_date": "2026-12-17",
+      "close": 1325.0,
+      "change_pct": -0.46,
       "trend": "混在",
       "macd_state": "弱気",
-      "rsi14": 40.8,
+      "rsi14": 39.7,
       "ma_state": "50MA > 200MA",
-      "ma50": 1345.16,
-      "ma200": 1148.21,
-      "macd": 1.1273,
-      "macd_signal": 13.0698,
+      "ma50": 1347.88,
+      "ma200": 1149.81,
+      "macd": -3.0226,
+      "macd_signal": 9.8513,
       "levels": {
-        "support20": 1320.0,
+        "support20": 1315.25,
         "resistance20": 1451.26,
-        "ma50": 1345.16,
-        "ma200": 1148.21,
+        "ma50": 1347.88,
+        "ma200": 1149.81,
         "low52": 850.51,
         "high52": 1475.25,
-        "support_distance_pct": 0.84,
-        "resistance_distance_pct": 9.03,
-        "range_position_pct": 8.5
+        "support_distance_pct": 0.74,
+        "resistance_distance_pct": 9.53,
+        "range_position_pct": 7.2
       },
       "structural_growth": {
         "ticker": "LLY",
         "status": "算定可能",
-        "score": 85.0,
+        "score": 83.8,
         "data_completeness_pct": 100,
         "required_completeness_pct": 70,
         "available_weight": 100,
-        "earned_points_on_available_axes": 85.0,
+        "earned_points_on_available_axes": 83.75,
         "axes": {
           "structural_growth_4y": {
             "weight": 20,
@@ -821,7 +821,7 @@
           "valuation_reasonableness": {
             "weight": 10,
             "score_pct": 100,
-            "forward_pe": 28.22,
+            "forward_pe": 28.09,
             "peg_ratio": 1.22
           },
           "price_confirmation": {
@@ -830,23 +830,23 @@
           },
           "volume_confirmation": {
             "weight": 5,
-            "score_pct": 50
+            "score_pct": 25
           }
         },
         "price_confirmation": {
           "weight": 10,
           "score_pct": 50,
           "trend": "混在",
-          "distance_to_52w_high_pct": 10.83
+          "distance_to_52w_high_pct": 11.34
         },
         "volume_confirmation": {
           "weight": 5,
-          "score_pct": 50,
-          "volume_ratio20": 1.06
+          "score_pct": 25,
+          "volume_ratio20": 0.98
         },
         "new_high_health": {
           "grade": "N/A",
-          "distance_to_52w_high_pct": 10.83,
+          "distance_to_52w_high_pct": 11.34,
           "basis": "52週高値から5%超離れており、新高値局面ではない"
         },
         "fundamentals": {
@@ -854,7 +854,7 @@
           "eps_growth_ttm_pct": 50.73,
           "fcf_growth_ttm_pct": 112.05,
           "operating_margin_ttm_pct": 51.25,
-          "forward_pe": 28.22,
+          "forward_pe": 28.09,
           "peg_ratio": 1.22
         },
         "fundamental_source": "StockAnalysis / S&P Global Market Intelligence",
@@ -898,19 +898,19 @@
         "method": "Proxy V1: current fundamental/competitive axes held constant; historical price and volume axes recomputed monthly. Look-ahead bias remains, so results are diagnostic only.",
         "lookahead_bias": true,
         "point_in_time_ready": false,
-        "history_start": "2021-12-17",
-        "history_end": "2026-12-16",
+        "history_start": "2021-12-20",
+        "history_end": "2026-12-17",
         "observations": 50,
         "buckets": {
           "HIGH": {
             "observations": 50,
-            "avg_forward_21d_pct": 3.29,
-            "positive_rate_21d_pct": 64.0,
-            "avg_forward_63d_pct": 9.68,
+            "avg_forward_21d_pct": 3.21,
+            "positive_rate_21d_pct": 62.0,
+            "avg_forward_63d_pct": 9.77,
             "positive_rate_63d_pct": 70.8,
-            "avg_forward_126d_pct": 20.69,
-            "positive_rate_126d_pct": 82.2,
-            "avg_max_drawdown_63d_pct": -8.61
+            "avg_forward_126d_pct": 20.73,
+            "positive_rate_126d_pct": 80.0,
+            "avg_max_drawdown_63d_pct": -8.66
           },
           "MID": {
             "observations": 0,
@@ -935,268 +935,268 @@
         },
         "records": [
           {
-            "date": "2024-12-06",
+            "date": "2024-12-09",
             "proxy_score": 80.0,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -4.78,
-              "63d": -0.59,
-              "126d": -2.19
+              "21d": -0.46,
+              "63d": -0.24,
+              "126d": 1.05
             },
-            "max_drawdown_63d_pct": -12.3
+            "max_drawdown_63d_pct": -9.78
           },
           {
-            "date": "2025-01-08",
-            "proxy_score": 80.0,
+            "date": "2025-01-10",
+            "proxy_score": 83.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 10.37,
-              "63d": -8.42,
-              "126d": 1.54
+              "21d": 8.14,
+              "63d": -8.44,
+              "126d": -3.52
             },
-            "max_drawdown_63d_pct": -13.99
+            "max_drawdown_63d_pct": -15.35
           },
           {
-            "date": "2025-02-10",
+            "date": "2025-02-11",
             "proxy_score": 82.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -5.41,
-              "63d": -13.04,
-              "126d": -26.41
+              "21d": -7.32,
+              "63d": -13.75,
+              "126d": -23.64
             },
-            "max_drawdown_63d_pct": -22.07
+            "max_drawdown_63d_pct": -21.72
           },
           {
-            "date": "2025-03-12",
+            "date": "2025-03-13",
             "proxy_score": 78.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -12.28,
-              "63d": -1.61,
-              "126d": -7.98
+              "21d": -8.64,
+              "63d": 1.29,
+              "126d": -5.77
             },
-            "max_drawdown_63d_pct": -17.61
+            "max_drawdown_63d_pct": -15.54
           },
           {
-            "date": "2025-04-10",
+            "date": "2025-04-11",
+            "proxy_score": 78.8,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 1.86,
+              "63d": 5.37,
+              "126d": 11.88
+            },
+            "max_drawdown_63d_pct": -3.2
+          },
+          {
+            "date": "2025-05-13",
+            "proxy_score": 78.8,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 8.84,
+              "63d": -11.47,
+              "126d": 32.51
+            },
+            "max_drawdown_63d_pct": -16.39
+          },
+          {
+            "date": "2025-06-12",
             "proxy_score": 80.0,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 4.81,
-              "63d": 10.88,
-              "126d": 15.62
+              "21d": -4.96,
+              "63d": -6.98,
+              "126d": 24.3
             },
-            "max_drawdown_63d_pct": -1.65
+            "max_drawdown_63d_pct": -23.18
           },
           {
-            "date": "2025-05-12",
-            "proxy_score": 82.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 7.02,
-              "63d": -15.37,
-              "126d": 27.94
-            },
-            "max_drawdown_63d_pct": -17.44
-          },
-          {
-            "date": "2025-06-11",
-            "proxy_score": 80.0,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -1.15,
-              "63d": -6.47,
-              "126d": 22.88
-            },
-            "max_drawdown_63d_pct": -22.86
-          },
-          {
-            "date": "2025-07-14",
-            "proxy_score": 80.0,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -20.01,
-              "63d": 4.27,
-              "126d": 35.24
-            },
-            "max_drawdown_63d_pct": -21.96
-          },
-          {
-            "date": "2025-08-12",
-            "proxy_score": 80.0,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 18.27,
-              "63d": 51.17,
-              "126d": 58.77
-            },
-            "max_drawdown_63d_pct": 0.0
-          },
-          {
-            "date": "2025-09-11",
-            "proxy_score": 80.0,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 10.21,
-              "63d": 31.39,
-              "126d": 30.25
-            },
-            "max_drawdown_63d_pct": -5.85
-          },
-          {
-            "date": "2025-10-10",
+            "date": "2025-07-15",
             "proxy_score": 83.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 15.97,
-              "63d": 29.7,
-              "126d": 10.68
+              "21d": -14.42,
+              "63d": 6.17,
+              "126d": 39.58
             },
-            "max_drawdown_63d_pct": -5.96
+            "max_drawdown_63d_pct": -19.17
           },
           {
-            "date": "2025-11-10",
-            "proxy_score": 92.5,
+            "date": "2025-08-13",
+            "proxy_score": 80.0,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 2.79,
+              "21d": 14.37,
+              "63d": 49.68,
+              "126d": 57.2
+            },
+            "max_drawdown_63d_pct": -0.82
+          },
+          {
+            "date": "2025-09-12",
+            "proxy_score": 80.0,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 8.47,
+              "63d": 33.62,
+              "126d": 30.94
+            },
+            "max_drawdown_63d_pct": -5.74
+          },
+          {
+            "date": "2025-10-13",
+            "proxy_score": 82.5,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 20.65,
+              "63d": 31.46,
+              "126d": 10.45
+            },
+            "max_drawdown_63d_pct": -4.34
+          },
+          {
+            "date": "2025-11-11",
+            "proxy_score": 90.0,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 2.1,
               "63d": 5.02,
-              "126d": 5.08
+              "126d": 1.83
             },
-            "max_drawdown_63d_pct": -0.14
+            "max_drawdown_63d_pct": -1.16
           },
           {
-            "date": "2025-12-10",
-            "proxy_score": 88.8,
+            "date": "2025-12-11",
+            "proxy_score": 91.2,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 8.79,
-              "63d": -0.86,
-              "126d": 14.03
+              "21d": 6.72,
+              "63d": -2.01,
+              "126d": 11.89
             },
-            "max_drawdown_63d_pct": -2.82
+            "max_drawdown_63d_pct": -4.34
           },
           {
-            "date": "2026-01-12",
+            "date": "2026-01-13",
             "proxy_score": 87.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -6.09,
-              "63d": -14.66,
-              "126d": 7.0
+              "21d": -3.61,
+              "63d": -15.98,
+              "126d": 8.54
             },
-            "max_drawdown_63d_pct": -18.86
+            "max_drawdown_63d_pct": -18.57
           },
           {
-            "date": "2026-02-11",
-            "proxy_score": 82.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -2.97,
-              "63d": 0.05,
-              "126d": 19.09
-            },
-            "max_drawdown_63d_pct": -16.22
-          },
-          {
-            "date": "2026-03-13",
-            "proxy_score": 82.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -6.35,
-              "63d": 15.02,
-              "126d": 15.55
-            },
-            "max_drawdown_63d_pct": -13.66
-          },
-          {
-            "date": "2026-04-14",
-            "proxy_score": 82.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 10.11,
-              "63d": 25.38,
-              "126d": 26.45
-            },
-            "max_drawdown_63d_pct": -7.8
-          },
-          {
-            "date": "2026-05-13",
-            "proxy_score": 88.8,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 11.54,
-              "63d": 19.03,
-              "126d": 41.5
-            },
-            "max_drawdown_63d_pct": -3.63
-          },
-          {
-            "date": "2026-06-12",
-            "proxy_score": 87.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 2.09,
-              "63d": 0.47,
-              "126d": 21.35
-            },
-            "max_drawdown_63d_pct": -4.75
-          },
-          {
-            "date": "2026-07-15",
-            "proxy_score": 88.8,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 4.53,
-              "63d": 0.85,
-              "126d": null
-            },
-            "max_drawdown_63d_pct": -4.11
-          },
-          {
-            "date": "2026-08-13",
-            "proxy_score": 87.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -5.85,
-              "63d": 18.88,
-              "126d": null
-            },
-            "max_drawdown_63d_pct": -7.92
-          },
-          {
-            "date": "2026-09-14",
+            "date": "2026-02-12",
             "proxy_score": 83.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 2.48,
-              "63d": 20.78,
-              "126d": null
+              "21d": -4.73,
+              "63d": -3.04,
+              "126d": 13.67
             },
-            "max_drawdown_63d_pct": -0.62
+            "max_drawdown_63d_pct": -18.08
           },
           {
-            "date": "2026-10-13",
+            "date": "2026-03-16",
             "proxy_score": 83.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 23.21,
+              "21d": -8.5,
+              "63d": 14.18,
+              "126d": 14.86
+            },
+            "max_drawdown_63d_pct": -14.01
+          },
+          {
+            "date": "2026-04-15",
+            "proxy_score": 86.2,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 11.23,
+              "63d": 29.19,
+              "126d": 33.56
+            },
+            "max_drawdown_63d_pct": -6.02
+          },
+          {
+            "date": "2026-05-14",
+            "proxy_score": 87.5,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 12.18,
+              "63d": 17.23,
+              "126d": 41.78
+            },
+            "max_drawdown_63d_pct": -2.76
+          },
+          {
+            "date": "2026-06-15",
+            "proxy_score": 88.8,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 3.53,
+              "63d": 0.6,
+              "126d": 20.72
+            },
+            "max_drawdown_63d_pct": -4.44
+          },
+          {
+            "date": "2026-07-16",
+            "proxy_score": 88.8,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 0.94,
+              "63d": 3.38,
+              "126d": null
+            },
+            "max_drawdown_63d_pct": -5.13
+          },
+          {
+            "date": "2026-08-14",
+            "proxy_score": 88.8,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": -3.73,
+              "63d": 20.94,
+              "126d": null
+            },
+            "max_drawdown_63d_pct": -5.67
+          },
+          {
+            "date": "2026-09-15",
+            "proxy_score": 82.5,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 6.39,
+              "63d": 20.0,
+              "126d": null
+            },
+            "max_drawdown_63d_pct": -0.43
+          },
+          {
+            "date": "2026-10-14",
+            "proxy_score": 91.2,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 18.08,
               "63d": null,
               "126d": null
             },
             "max_drawdown_63d_pct": 0.0
           },
           {
-            "date": "2026-11-11",
+            "date": "2026-11-12",
             "proxy_score": 87.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -4.34,
+              "21d": -4.48,
               "63d": null,
               "126d": null
             },
-            "max_drawdown_63d_pct": -8.16
+            "max_drawdown_63d_pct": -7.85
           }
         ]
       },
@@ -1313,7 +1313,7 @@
           "status": "REVIEW_DUE",
           "latest_period": "2026-Q2",
           "latest_available_from": "2026-08-05",
-          "days_since_latest": 134,
+          "days_since_latest": 135,
           "review_after_days": 100,
           "review_due": true
         }
@@ -1487,36 +1487,36 @@
     {
       "ticker": "BSY",
       "name": "Bentley Systems",
-      "trade_date": "2026-12-16",
-      "close": 38.68,
-      "change_pct": -0.21,
+      "trade_date": "2026-12-17",
+      "close": 38.16,
+      "change_pct": -1.34,
       "trend": "混在",
       "macd_state": "弱気",
-      "rsi14": 34.8,
+      "rsi14": 32.8,
       "ma_state": "50MA > 200MA",
-      "ma50": 40.78,
-      "ma200": 35.5,
-      "macd": -0.5165,
-      "macd_signal": 0.0983,
+      "ma50": 40.84,
+      "ma200": 35.49,
+      "macd": -0.6883,
+      "macd_signal": -0.059,
       "levels": {
         "support20": 37.99,
-        "resistance20": 44.08,
-        "ma50": 40.78,
-        "ma200": 35.5,
+        "resistance20": 43.96,
+        "ma50": 40.84,
+        "ma200": 35.49,
         "low52": 28.08,
         "high52": 48.17,
-        "support_distance_pct": 1.82,
-        "resistance_distance_pct": 13.96,
-        "range_position_pct": 11.3
+        "support_distance_pct": 0.45,
+        "resistance_distance_pct": 15.2,
+        "range_position_pct": 2.8
       },
       "structural_growth": {
         "ticker": "BSY",
         "status": "算定可能",
-        "score": 67.5,
+        "score": 65.0,
         "data_completeness_pct": 100,
         "required_completeness_pct": 70,
         "available_weight": 100,
-        "earned_points_on_available_axes": 67.5,
+        "earned_points_on_available_axes": 65.0,
         "axes": {
           "structural_growth_4y": {
             "weight": 20,
@@ -1568,7 +1568,7 @@
           "valuation_reasonableness": {
             "weight": 10,
             "score_pct": 75,
-            "forward_pe": 26.16,
+            "forward_pe": 25.81,
             "peg_ratio": 1.95
           },
           "price_confirmation": {
@@ -1577,23 +1577,23 @@
           },
           "volume_confirmation": {
             "weight": 5,
-            "score_pct": 100
+            "score_pct": 50
           }
         },
         "price_confirmation": {
           "weight": 10,
           "score_pct": 50,
           "trend": "混在",
-          "distance_to_52w_high_pct": 24.53
+          "distance_to_52w_high_pct": 26.23
         },
         "volume_confirmation": {
           "weight": 5,
-          "score_pct": 100,
-          "volume_ratio20": 1.68
+          "score_pct": 50,
+          "volume_ratio20": 1.19
         },
         "new_high_health": {
           "grade": "N/A",
-          "distance_to_52w_high_pct": 24.53,
+          "distance_to_52w_high_pct": 26.23,
           "basis": "52週高値から5%超離れており、新高値局面ではない"
         },
         "fundamentals": {
@@ -1601,7 +1601,7 @@
           "eps_growth_ttm_pct": 22.36,
           "fcf_growth_ttm_pct": 6.33,
           "operating_margin_ttm_pct": 26.4,
-          "forward_pe": 26.16,
+          "forward_pe": 25.81,
           "peg_ratio": 1.95
         },
         "fundamental_source": "StockAnalysis / S&P Global Market Intelligence",
@@ -1645,8 +1645,8 @@
         "method": "Proxy V1: current fundamental/competitive axes held constant; historical price and volume axes recomputed monthly. Look-ahead bias remains, so results are diagnostic only.",
         "lookahead_bias": true,
         "point_in_time_ready": false,
-        "history_start": "2021-12-17",
-        "history_end": "2026-12-16",
+        "history_start": "2021-12-20",
+        "history_end": "2026-12-17",
         "observations": 50,
         "buckets": {
           "HIGH": {
@@ -1661,13 +1661,13 @@
           },
           "MID": {
             "observations": 50,
-            "avg_forward_21d_pct": 0.77,
+            "avg_forward_21d_pct": 0.73,
             "positive_rate_21d_pct": 48.0,
             "avg_forward_63d_pct": 1.7,
             "positive_rate_63d_pct": 56.2,
-            "avg_forward_126d_pct": 1.84,
-            "positive_rate_126d_pct": 44.4,
-            "avg_max_drawdown_63d_pct": -10.93
+            "avg_forward_126d_pct": 1.97,
+            "positive_rate_126d_pct": 46.7,
+            "avg_max_drawdown_63d_pct": -11.02
           },
           "LOW": {
             "observations": 0,
@@ -1682,268 +1682,268 @@
         },
         "records": [
           {
-            "date": "2024-12-06",
+            "date": "2024-12-09",
             "proxy_score": 60.0,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -6.03,
-              "63d": -17.99,
-              "126d": -2.96
+              "21d": -5.68,
+              "63d": -17.5,
+              "126d": 1.15
             },
-            "max_drawdown_63d_pct": -18.19
+            "max_drawdown_63d_pct": -17.77
           },
           {
-            "date": "2025-01-08",
-            "proxy_score": 57.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -0.92,
-              "63d": -11.0,
-              "126d": 21.91
-            },
-            "max_drawdown_63d_pct": -21.89
-          },
-          {
-            "date": "2025-02-10",
-            "proxy_score": 57.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -11.92,
-              "63d": 3.07,
-              "126d": 13.09
-            },
-            "max_drawdown_63d_pct": -21.16
-          },
-          {
-            "date": "2025-03-12",
-            "proxy_score": 57.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 1.99,
-              "63d": 18.34,
-              "126d": 31.06
-            },
-            "max_drawdown_63d_pct": -10.49
-          },
-          {
-            "date": "2025-04-10",
+            "date": "2025-01-10",
             "proxy_score": 58.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 14.74,
-              "63d": 36.97,
-              "126d": 18.63
+              "21d": 1.68,
+              "63d": -8.63,
+              "126d": 25.23
             },
-            "max_drawdown_63d_pct": -2.02
+            "max_drawdown_63d_pct": -20.39
           },
           {
-            "date": "2025-05-12",
-            "proxy_score": 65.0,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 1.13,
-              "63d": 9.72,
-              "126d": -2.95
-            },
-            "max_drawdown_63d_pct": -1.28
-          },
-          {
-            "date": "2025-06-11",
-            "proxy_score": 62.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 18.04,
-              "63d": 10.75,
-              "126d": -15.25
-            },
-            "max_drawdown_63d_pct": -0.22
-          },
-          {
-            "date": "2025-07-14",
-            "proxy_score": 71.2,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -8.09,
-              "63d": -13.39,
-              "126d": -29.55
-            },
-            "max_drawdown_63d_pct": -13.72
-          },
-          {
-            "date": "2025-08-12",
-            "proxy_score": 65.0,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 2.08,
-              "63d": -11.55,
-              "126d": -35.23
-            },
-            "max_drawdown_63d_pct": -12.83
-          },
-          {
-            "date": "2025-09-11",
-            "proxy_score": 62.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -7.69,
-              "63d": -23.48,
-              "126d": -28.56
-            },
-            "max_drawdown_63d_pct": -25.49
-          },
-          {
-            "date": "2025-10-10",
-            "proxy_score": 62.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -6.14,
-              "63d": -18.66,
-              "126d": -32.66
-            },
-            "max_drawdown_63d_pct": -23.61
-          },
-          {
-            "date": "2025-11-10",
-            "proxy_score": 62.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -11.68,
-              "63d": -26.77,
-              "126d": -32.53
-            },
-            "max_drawdown_63d_pct": -33.15
-          },
-          {
-            "date": "2025-12-10",
-            "proxy_score": 60.0,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -1.88,
-              "63d": -6.65,
-              "126d": -25.03
-            },
-            "max_drawdown_63d_pct": -24.31
-          },
-          {
-            "date": "2026-01-12",
+            "date": "2025-02-11",
             "proxy_score": 58.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -15.5,
-              "63d": -17.21,
-              "126d": -21.43
+              "21d": -13.98,
+              "63d": 3.24,
+              "126d": 11.71
             },
-            "max_drawdown_63d_pct": -23.19
+            "max_drawdown_63d_pct": -21.7
           },
           {
-            "date": "2026-02-11",
-            "proxy_score": 62.5,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 12.59,
-              "63d": -7.87,
-              "126d": 7.78
-            },
-            "max_drawdown_63d_pct": -10.02
-          },
-          {
-            "date": "2026-03-13",
-            "proxy_score": 60.0,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": -12.99,
-              "63d": -19.69,
-              "126d": -16.99
-            },
-            "max_drawdown_63d_pct": -22.89
-          },
-          {
-            "date": "2026-04-14",
+            "date": "2025-03-13",
             "proxy_score": 58.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -5.96,
-              "63d": -5.09,
-              "126d": 5.51
+              "21d": 4.46,
+              "63d": 22.61,
+              "126d": 31.99
             },
-            "max_drawdown_63d_pct": -15.51
+            "max_drawdown_63d_pct": -8.98
           },
           {
-            "date": "2026-05-13",
+            "date": "2025-04-11",
+            "proxy_score": 58.8,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 14.89,
+              "63d": 37.06,
+              "126d": 21.36
+            },
+            "max_drawdown_63d_pct": -0.26
+          },
+          {
+            "date": "2025-05-13",
+            "proxy_score": 63.7,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 2.16,
+              "63d": 8.21,
+              "126d": -6.58
+            },
+            "max_drawdown_63d_pct": -2.12
+          },
+          {
+            "date": "2025-06-12",
             "proxy_score": 62.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -1.86,
-              "63d": 16.99,
-              "126d": 42.21
+              "21d": 16.78,
+              "63d": 7.65,
+              "126d": -16.41
             },
-            "max_drawdown_63d_pct": -10.15
+            "max_drawdown_63d_pct": -1.27
           },
           {
-            "date": "2026-06-12",
+            "date": "2025-07-15",
+            "proxy_score": 67.5,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": -9.3,
+              "63d": -11.46,
+              "126d": -31.29
+            },
+            "max_drawdown_63d_pct": -14.39
+          },
+          {
+            "date": "2025-08-13",
+            "proxy_score": 66.2,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 1.63,
+              "63d": -13.67,
+              "126d": -34.54
+            },
+            "max_drawdown_63d_pct": -14.1
+          },
+          {
+            "date": "2025-09-12",
             "proxy_score": 62.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 2.84,
-              "63d": 3.36,
-              "126d": 31.01
+              "21d": -3.95,
+              "63d": -22.35,
+              "126d": -28.11
             },
-            "max_drawdown_63d_pct": -8.45
+            "max_drawdown_63d_pct": -24.75
           },
           {
-            "date": "2026-07-15",
+            "date": "2025-10-13",
+            "proxy_score": 62.5,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": -11.56,
+              "63d": -22.4,
+              "126d": -33.04
+            },
+            "max_drawdown_63d_pct": -25.86
+          },
+          {
+            "date": "2025-11-11",
+            "proxy_score": 63.7,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": -8.58,
+              "63d": -24.17,
+              "126d": -29.42
+            },
+            "max_drawdown_63d_pct": -31.14
+          },
+          {
+            "date": "2025-12-11",
             "proxy_score": 57.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 15.92,
-              "63d": 11.16,
-              "126d": null
+              "21d": -4.01,
+              "63d": -7.42,
+              "126d": -25.74
             },
-            "max_drawdown_63d_pct": -6.64
+            "max_drawdown_63d_pct": -24.68
           },
           {
-            "date": "2026-08-13",
-            "proxy_score": 65.0,
+            "date": "2026-01-13",
+            "proxy_score": 57.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -13.29,
-              "63d": 21.55,
-              "126d": null
+              "21d": -13.58,
+              "63d": -13.71,
+              "126d": -16.09
             },
-            "max_drawdown_63d_pct": -16.96
+            "max_drawdown_63d_pct": -21.87
           },
           {
-            "date": "2026-09-14",
-            "proxy_score": 60.0,
-            "data_completeness_pct": 100,
-            "forward_returns_pct": {
-              "21d": 10.6,
-              "63d": 26.75,
-              "126d": null
-            },
-            "max_drawdown_63d_pct": -4.23
-          },
-          {
-            "date": "2026-10-13",
+            "date": "2026-02-12",
             "proxy_score": 62.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": 26.75,
+              "21d": 11.61,
+              "63d": -6.92,
+              "126d": 6.28
+            },
+            "max_drawdown_63d_pct": -10.5
+          },
+          {
+            "date": "2026-03-16",
+            "proxy_score": 60.0,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": -10.54,
+              "63d": -19.78,
+              "126d": -16.24
+            },
+            "max_drawdown_63d_pct": -22.62
+          },
+          {
+            "date": "2026-04-15",
+            "proxy_score": 57.5,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": -6.78,
+              "63d": -2.76,
+              "126d": 3.05
+            },
+            "max_drawdown_63d_pct": -17.54
+          },
+          {
+            "date": "2026-05-14",
+            "proxy_score": 61.3,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": -3.81,
+              "63d": 14.18,
+              "126d": 39.22
+            },
+            "max_drawdown_63d_pct": -11.54
+          },
+          {
+            "date": "2026-06-15",
+            "proxy_score": 61.3,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 8.45,
+              "63d": 4.42,
+              "126d": 30.53
+            },
+            "max_drawdown_63d_pct": -8.03
+          },
+          {
+            "date": "2026-07-16",
+            "proxy_score": 60.0,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 9.45,
+              "63d": 5.98,
+              "126d": null
+            },
+            "max_drawdown_63d_pct": -11.07
+          },
+          {
+            "date": "2026-08-14",
+            "proxy_score": 61.3,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": -12.03,
+              "63d": 21.94,
+              "126d": null
+            },
+            "max_drawdown_63d_pct": -16.23
+          },
+          {
+            "date": "2026-09-15",
+            "proxy_score": 62.5,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 10.07,
+              "63d": 25.0,
+              "126d": null
+            },
+            "max_drawdown_63d_pct": -4.77
+          },
+          {
+            "date": "2026-10-14",
+            "proxy_score": 62.5,
+            "data_completeness_pct": 100,
+            "forward_returns_pct": {
+              "21d": 25.93,
               "63d": null,
               "126d": null
             },
-            "max_drawdown_63d_pct": -1.11
+            "max_drawdown_63d_pct": 0.0
           },
           {
-            "date": "2026-11-11",
-            "proxy_score": 68.8,
+            "date": "2026-11-12",
+            "proxy_score": 67.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
-              "21d": -9.59,
+              "21d": -9.82,
               "63d": null,
               "126d": null
             },
-            "max_drawdown_63d_pct": -14.51
+            "max_drawdown_63d_pct": -14.03
           }
         ]
       },
@@ -2048,7 +2048,7 @@
           "status": "REVIEW_DUE",
           "latest_period": "2026-Q2",
           "latest_available_from": "2026-08-05",
-          "days_since_latest": 134,
+          "days_since_latest": 135,
           "review_after_days": 100,
           "review_due": true
         }
@@ -2222,27 +2222,27 @@
     {
       "ticker": "MSTR",
       "name": "Strategy Inc.",
-      "trade_date": "2026-12-16",
-      "close": 53.63,
-      "change_pct": -5.51,
+      "trade_date": "2026-12-17",
+      "close": 58.8,
+      "change_pct": 9.64,
       "trend": "下降",
-      "macd_state": "弱気",
-      "rsi14": 24.5,
+      "macd_state": "強気",
+      "rsi14": 30.8,
       "ma_state": "50MA < 200MA",
-      "ma50": 110.7,
-      "ma200": 126.66,
-      "macd": -15.3086,
-      "macd_signal": -15.3049,
+      "ma50": 108.81,
+      "ma200": 126.22,
+      "macd": -14.7548,
+      "macd_signal": -15.1949,
       "levels": {
         "support20": 51.65,
-        "resistance20": 95.51,
-        "ma50": 110.7,
-        "ma200": 126.66,
+        "resistance20": 93.83,
+        "ma50": 108.81,
+        "ma200": 126.22,
         "low52": 51.65,
         "high52": 197.0,
-        "support_distance_pct": 3.83,
-        "resistance_distance_pct": 78.09,
-        "range_position_pct": 4.5
+        "support_distance_pct": 13.84,
+        "resistance_distance_pct": 59.57,
+        "range_position_pct": 17.0
       },
       "structural_growth": null,
       "signal": "SHADOW",
@@ -2254,27 +2254,27 @@
     {
       "ticker": "SOXL",
       "name": "Direxion Daily Semiconductor Bull 3X",
-      "trade_date": "2026-12-16",
-      "close": 35.96,
-      "change_pct": 19.31,
+      "trade_date": "2026-12-17",
+      "close": 45.1,
+      "change_pct": 25.42,
       "trend": "下降",
       "macd_state": "強気",
-      "rsi14": 42.7,
+      "rsi14": 49.4,
       "ma_state": "50MA < 200MA",
-      "ma50": 67.86,
-      "ma200": 121.33,
-      "macd": -9.4678,
-      "macd_signal": -11.1982,
+      "ma50": 65.59,
+      "ma200": 121.27,
+      "macd": -8.0153,
+      "macd_signal": -10.5616,
       "levels": {
         "support20": 24.61,
         "resistance20": 56.36,
-        "ma50": 67.86,
-        "ma200": 121.33,
+        "ma50": 65.59,
+        "ma200": 121.27,
         "low52": 24.61,
         "high52": 302.0,
-        "support_distance_pct": 46.12,
-        "resistance_distance_pct": 56.73,
-        "range_position_pct": 35.7
+        "support_distance_pct": 83.26,
+        "resistance_distance_pct": 24.97,
+        "range_position_pct": 64.5
       },
       "structural_growth": null,
       "signal": "SHADOW",
@@ -2290,10 +2290,10 @@
           "positive": 4,
           "available": 4,
           "symbols": {
-            "SOX": 5.99,
-            "SOXX": 6.57,
-            "SMH": 5.54,
-            "NASDAQ": 1.48
+            "SOX": 8.65,
+            "SOXX": 8.73,
+            "SMH": 8.33,
+            "NASDAQ": 4.14
           }
         },
         "high_warning": false,
@@ -2305,15 +2305,11 @@
     {
       "symbol": "SPX",
       "name": "S&P 500",
-      "trade_date": "2026-12-16",
-      "value": 6974.08,
-      "change_pct": 1.17,
+      "trade_date": "2026-12-17",
+      "value": 7196.6,
+      "change_pct": 3.19,
       "source": "Yahoo Finance",
       "history": [
-        {
-          "date": "2026-11-19",
-          "value": 7175.83
-        },
         {
           "date": "2026-11-20",
           "value": 6910.39
@@ -2385,21 +2381,21 @@
         {
           "date": "2026-12-16",
           "value": 6974.08
+        },
+        {
+          "date": "2026-12-17",
+          "value": 7196.6
         }
       ]
     },
     {
       "symbol": "NASDAQ",
       "name": "NASDAQ Composite",
-      "trade_date": "2026-12-16",
-      "value": 23448.5,
-      "change_pct": 1.48,
+      "trade_date": "2026-12-17",
+      "value": 24420.18,
+      "change_pct": 4.14,
       "source": "Yahoo Finance",
       "history": [
-        {
-          "date": "2026-11-19",
-          "value": 23879.2
-        },
         {
           "date": "2026-11-20",
           "value": 22617.73
@@ -2471,21 +2467,21 @@
         {
           "date": "2026-12-16",
           "value": 23448.5
+        },
+        {
+          "date": "2026-12-17",
+          "value": 24420.18
         }
       ]
     },
     {
       "symbol": "SOX",
       "name": "PHLX Semiconductor",
-      "trade_date": "2026-12-16",
-      "value": 9369.93,
-      "change_pct": 5.99,
+      "trade_date": "2026-12-17",
+      "value": 10180.03,
+      "change_pct": 8.65,
       "source": "Yahoo Finance",
       "history": [
-        {
-          "date": "2026-11-19",
-          "value": 9419.72
-        },
         {
           "date": "2026-11-20",
           "value": 8408.59
@@ -2557,21 +2553,21 @@
         {
           "date": "2026-12-16",
           "value": 9369.93
+        },
+        {
+          "date": "2026-12-17",
+          "value": 10180.03
         }
       ]
     },
     {
       "symbol": "VIX",
       "name": "Volatility Index",
-      "trade_date": "2026-12-16",
-      "value": 23.77,
-      "change_pct": -6.42,
+      "trade_date": "2026-12-17",
+      "value": 20.38,
+      "change_pct": -14.26,
       "source": "Yahoo Finance",
       "history": [
-        {
-          "date": "2026-11-19",
-          "value": 28.44
-        },
         {
           "date": "2026-11-20",
           "value": 35.89
@@ -2647,21 +2643,21 @@
         {
           "date": "2026-12-16",
           "value": 23.77
+        },
+        {
+          "date": "2026-12-17",
+          "value": 20.38
         }
       ]
     },
     {
       "symbol": "US10Y",
       "name": "米10年金利",
-      "trade_date": "2026-12-16",
-      "value": 4.895,
-      "change_pct": 1.16,
+      "trade_date": "2026-12-17",
+      "value": 4.971,
+      "change_pct": 1.55,
       "source": "Yahoo Finance",
       "history": [
-        {
-          "date": "2026-11-19",
-          "value": 5.052
-        },
         {
           "date": "2026-11-20",
           "value": 4.912
@@ -2733,143 +2729,21 @@
         {
           "date": "2026-12-16",
           "value": 4.895
-        }
-      ]
-    },
-    {
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "trade_date": "2026-12-16",
-      "value": 43988.54,
-      "change_pct": -0.56,
-      "source": "Yahoo Finance",
-      "history": [
-        {
-          "date": "2026-11-19",
-          "value": 61901.82
         },
         {
-          "date": "2026-11-20",
-          "value": 58798.98
-        },
-        {
-          "date": "2026-11-21",
-          "value": 60094.09
-        },
-        {
-          "date": "2026-11-22",
-          "value": 61161.91
-        },
-        {
-          "date": "2026-11-23",
-          "value": 61210.98
-        },
-        {
-          "date": "2026-11-24",
-          "value": 59747.77
-        },
-        {
-          "date": "2026-11-25",
-          "value": 60378.2
-        },
-        {
-          "date": "2026-11-26",
-          "value": 60494.71
-        },
-        {
-          "date": "2026-11-27",
-          "value": 59866.37
-        },
-        {
-          "date": "2026-11-28",
-          "value": 59321.42
-        },
-        {
-          "date": "2026-11-29",
-          "value": 59959.48
-        },
-        {
-          "date": "2026-11-30",
-          "value": 59535.66
-        },
-        {
-          "date": "2026-12-01",
-          "value": 59621.58
-        },
-        {
-          "date": "2026-12-02",
-          "value": 58867.99
-        },
-        {
-          "date": "2026-12-03",
-          "value": 52760.89
-        },
-        {
-          "date": "2026-12-04",
-          "value": 45358.29
-        },
-        {
-          "date": "2026-12-05",
-          "value": 43018.34
-        },
-        {
-          "date": "2026-12-06",
-          "value": 46408.95
-        },
-        {
-          "date": "2026-12-07",
-          "value": 47403.43
-        },
-        {
-          "date": "2026-12-08",
-          "value": 47297.52
-        },
-        {
-          "date": "2026-12-09",
-          "value": 50420.13
-        },
-        {
-          "date": "2026-12-10",
-          "value": 46876.63
-        },
-        {
-          "date": "2026-12-11",
-          "value": 46930.45
-        },
-        {
-          "date": "2026-12-12",
-          "value": 47602.06
-        },
-        {
-          "date": "2026-12-13",
-          "value": 47585.77
-        },
-        {
-          "date": "2026-12-14",
-          "value": 45696.64
-        },
-        {
-          "date": "2026-12-15",
-          "value": 44234.39
-        },
-        {
-          "date": "2026-12-16",
-          "value": 43988.54
+          "date": "2026-12-17",
+          "value": 4.971
         }
       ]
     },
     {
       "symbol": "SOXX",
       "name": "iShares Semiconductor ETF",
-      "trade_date": "2026-12-16",
-      "value": 136.84,
-      "change_pct": 6.57,
+      "trade_date": "2026-12-17",
+      "value": 148.78,
+      "change_pct": 8.73,
       "source": "Yahoo Finance",
       "history": [
-        {
-          "date": "2026-11-19",
-          "value": 137.95
-        },
         {
           "date": "2026-11-20",
           "value": 123.4
@@ -2941,21 +2815,21 @@
         {
           "date": "2026-12-16",
           "value": 136.84
+        },
+        {
+          "date": "2026-12-17",
+          "value": 148.78
         }
       ]
     },
     {
       "symbol": "SMH",
       "name": "VanEck Semiconductor ETF",
-      "trade_date": "2026-12-16",
-      "value": 432.29,
-      "change_pct": 5.54,
+      "trade_date": "2026-12-17",
+      "value": 468.28,
+      "change_pct": 8.33,
       "source": "Yahoo Finance",
       "history": [
-        {
-          "date": "2026-11-19",
-          "value": 447.48
-        },
         {
           "date": "2026-11-20",
           "value": 400.06
@@ -3027,6 +2901,10 @@
         {
           "date": "2026-12-16",
           "value": 432.29
+        },
+        {
+          "date": "2026-12-17",
+          "value": 468.28
         }
       ]
     }
