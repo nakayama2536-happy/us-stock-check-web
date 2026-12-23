@@ -2,16 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-11-13T12:01:47+09:00",
-      "us_trade_date": "2026-11-12",
-      "run_state": "NO_CHANGE",
-      "source_crosscheck": "PASS",
-      "warnings": [
-        "BTC: market environment value for confirmed trade date 2026-11-12 is unavailable."
-      ],
-      "errors": []
-    },
-    {
       "generated_at_jst": "2026-11-13T18:47:23+09:00",
       "us_trade_date": "2026-11-12",
       "run_state": "NO_CHANGE",
@@ -1137,6 +1127,23 @@
       "generated_at_jst": "2026-12-23T10:33:45+09:00",
       "us_trade_date": "2026-12-22",
       "run_state": "NORMAL",
+      "source_crosscheck": "PENDING",
+      "warnings": [
+        "PLTR: independent close is not published for 2026-12-22.",
+        "LLY: independent close is not published for 2026-12-22.",
+        "BSY: independent close is not published for 2026-12-22.",
+        "MSTR: independent close is not published for 2026-12-22.",
+        "SOXL: independent close is not published for 2026-12-22.",
+        "BTC: market environment value for confirmed trade date 2026-12-22 is unavailable.",
+        "SOXX: market environment value for confirmed trade date 2026-12-22 is unavailable.",
+        "SMH: market environment value for confirmed trade date 2026-12-22 is unavailable."
+      ],
+      "errors": []
+    },
+    {
+      "generated_at_jst": "2026-12-23T11:59:49+09:00",
+      "us_trade_date": "2026-12-22",
+      "run_state": "NO_CHANGE",
       "source_crosscheck": "PENDING",
       "warnings": [
         "PLTR: independent close is not published for 2026-12-22.",
