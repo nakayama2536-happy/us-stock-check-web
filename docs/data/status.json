@@ -5,7 +5,7 @@
   "app_state_ja": "Shadow検証中",
   "run_state": "NO_CHANGE",
   "us_trade_date": "2026-12-22",
-  "generated_at_jst": "2026-12-23T11:59:49+09:00",
+  "generated_at_jst": "2026-12-23T17:56:04+09:00",
   "message": "新しい米国取引日の確定データはありません。 独立終値の一部は確認待ちです。",
   "quality": {
     "qc": "PASS",
@@ -21,7 +21,11 @@
     "BSY: independent close is not published for 2026-12-22.",
     "MSTR: independent close is not published for 2026-12-22.",
     "SOXL: independent close is not published for 2026-12-22.",
-    "BTC: market environment value for confirmed trade date 2026-12-22 is unavailable.",
+    "SPX: market environment value for confirmed trade date 2026-12-22 is unavailable.",
+    "NASDAQ: market environment value for confirmed trade date 2026-12-22 is unavailable.",
+    "SOX: market environment value for confirmed trade date 2026-12-22 is unavailable.",
+    "VIX: market environment value for confirmed trade date 2026-12-22 is unavailable.",
+    "US10Y: market environment value for confirmed trade date 2026-12-22 is unavailable.",
     "SOXX: market environment value for confirmed trade date 2026-12-22 is unavailable.",
     "SMH: market environment value for confirmed trade date 2026-12-22 is unavailable."
   ],
