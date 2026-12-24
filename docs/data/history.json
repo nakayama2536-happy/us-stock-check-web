@@ -2,14 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-11-14T18:10:04+09:00",
-      "us_trade_date": "2026-11-13",
-      "run_state": "NO_CHANGE",
-      "source_crosscheck": "PASS",
-      "warnings": [],
-      "errors": []
-    },
-    {
       "generated_at_jst": "2026-11-15T10:11:34+09:00",
       "us_trade_date": "2026-11-13",
       "run_state": "NO_CHANGE",
@@ -1175,6 +1167,14 @@
         "BSY: independent close is not published for 2026-12-23.",
         "BTC: market environment value for confirmed trade date 2026-12-23 is unavailable."
       ],
+      "errors": []
+    },
+    {
+      "generated_at_jst": "2026-12-24T18:03:14+09:00",
+      "us_trade_date": "2026-12-23",
+      "run_state": "NO_CHANGE",
+      "source_crosscheck": "PASS",
+      "warnings": [],
       "errors": []
     }
   ]
