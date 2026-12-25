@@ -1,40 +1,40 @@
 {
   "schema_version": "0.2",
-  "summary": "2026-12-23 の確定値を維持しています。新しい米国取引日データはありません。",
+  "summary": "2026-12-24 のREGULAR確定値を取得し、5銘柄のテクニカル計算を完了しました。 独立終値照合は一部確認待ちです。",
   "stocks": [
     {
       "ticker": "PLTR",
       "name": "Palantir Technologies",
-      "trade_date": "2026-12-23",
-      "close": 207.83,
-      "change_pct": 1.01,
+      "trade_date": "2026-12-24",
+      "close": 208.16,
+      "change_pct": 0.16,
       "trend": "上昇",
       "macd_state": "強気",
-      "rsi14": 68.6,
+      "rsi14": 68.7,
       "ma_state": "50MA > 200MA",
-      "ma50": 180.44,
-      "ma200": 158.64,
-      "macd": 8.0515,
-      "macd_signal": 4.624,
+      "ma50": 180.58,
+      "ma200": 158.92,
+      "macd": 8.6349,
+      "macd_signal": 5.4262,
       "levels": {
-        "support20": 151.51,
+        "support20": 164.8,
         "resistance20": 210.97,
-        "ma50": 180.44,
-        "ma200": 158.64,
+        "ma50": 180.58,
+        "ma200": 158.92,
         "low52": 106.37,
         "high52": 212.94,
-        "support_distance_pct": 37.17,
-        "resistance_distance_pct": 1.51,
-        "range_position_pct": 94.7
+        "support_distance_pct": 26.31,
+        "resistance_distance_pct": 1.35,
+        "range_position_pct": 93.9
       },
       "structural_growth": {
         "ticker": "PLTR",
         "status": "算定可能",
-        "score": 87.5,
+        "score": 86.2,
         "data_completeness_pct": 100,
         "required_completeness_pct": 70,
         "available_weight": 100,
-        "earned_points_on_available_axes": 87.5,
+        "earned_points_on_available_axes": 86.25,
         "axes": {
           "structural_growth_4y": {
             "weight": 20,
@@ -86,8 +86,8 @@
           "valuation_reasonableness": {
             "weight": 10,
             "score_pct": 50,
-            "forward_pe": 90.15,
-            "peg_ratio": 1.52
+            "forward_pe": 90.3,
+            "peg_ratio": 1.53
           },
           "price_confirmation": {
             "weight": 10,
@@ -95,23 +95,23 @@
           },
           "volume_confirmation": {
             "weight": 5,
-            "score_pct": 25
+            "score_pct": 0
           }
         },
         "price_confirmation": {
           "weight": 10,
           "score_pct": 100,
           "trend": "上昇",
-          "distance_to_52w_high_pct": 2.46
+          "distance_to_52w_high_pct": 2.3
         },
         "volume_confirmation": {
           "weight": 5,
-          "score_pct": 25,
-          "volume_ratio20": 0.92
+          "score_pct": 0,
+          "volume_ratio20": 0.39
         },
         "new_high_health": {
           "grade": "B",
-          "distance_to_52w_high_pct": 2.46,
+          "distance_to_52w_high_pct": 2.3,
           "basis": "価格構造・MACD・RSI・出来高によるテクニカル暫定判定"
         },
         "fundamentals": {
@@ -119,8 +119,8 @@
           "eps_growth_ttm_pct": 228.81,
           "fcf_growth_ttm_pct": 126.0,
           "operating_margin_ttm_pct": 45.64,
-          "forward_pe": 90.15,
-          "peg_ratio": 1.52
+          "forward_pe": 90.3,
+          "peg_ratio": 1.53
         },
         "fundamental_source": "StockAnalysis / S&P Global Market Intelligence",
         "fundamental_last_updated": "Nov 3, 2026",
@@ -154,9 +154,9 @@
       },
       "signal": "SHADOW",
       "primary_source": "StockAnalysis/S&P Global Market Intelligence",
-      "shadow_source": "Yahoo Finance",
-      "shadow_close_diff_usd": 0.0,
-      "shadow_close_diff_pct": 0.0,
+      "shadow_source": "Independent close pending",
+      "shadow_close_diff_usd": null,
+      "shadow_close_diff_pct": null,
       "structural_backtest": {
         "status": "PROXY_V1",
         "ticker": "PLTR",
@@ -566,7 +566,7 @@
           "status": "REVIEW_DUE",
           "latest_period": "2026-Q2",
           "latest_available_from": "2026-08-03",
-          "days_since_latest": 143,
+          "days_since_latest": 144,
           "review_after_days": 100,
           "review_due": true
         }
@@ -740,27 +740,27 @@
     {
       "ticker": "LLY",
       "name": "Eli Lilly",
-      "trade_date": "2026-12-23",
-      "close": 1329.23,
-      "change_pct": 0.57,
+      "trade_date": "2026-12-24",
+      "close": 1349.81,
+      "change_pct": 1.55,
       "trend": "混在",
       "macd_state": "弱気",
-      "rsi14": 42.3,
+      "rsi14": 48.1,
       "ma_state": "50MA > 200MA",
-      "ma50": 1359.53,
-      "ma200": 1156.3,
-      "macd": -12.5144,
-      "macd_signal": -2.3886,
+      "ma50": 1362.35,
+      "ma200": 1158.05,
+      "macd": -11.2231,
+      "macd_signal": -4.1555,
       "levels": {
         "support20": 1285.35,
         "resistance20": 1451.26,
-        "ma50": 1359.53,
-        "ma200": 1156.3,
+        "ma50": 1362.35,
+        "ma200": 1158.05,
         "low52": 850.51,
         "high52": 1475.25,
-        "support_distance_pct": 3.41,
-        "resistance_distance_pct": 9.18,
-        "range_position_pct": 26.4
+        "support_distance_pct": 5.01,
+        "resistance_distance_pct": 7.52,
+        "range_position_pct": 38.9
       },
       "structural_growth": {
         "ticker": "LLY",
@@ -821,8 +821,8 @@
           "valuation_reasonableness": {
             "weight": 10,
             "score_pct": 100,
-            "forward_pe": 27.79,
-            "peg_ratio": 1.2
+            "forward_pe": 28.22,
+            "peg_ratio": 1.22
           },
           "price_confirmation": {
             "weight": 10,
@@ -837,16 +837,16 @@
           "weight": 10,
           "score_pct": 50,
           "trend": "混在",
-          "distance_to_52w_high_pct": 10.99
+          "distance_to_52w_high_pct": 9.29
         },
         "volume_confirmation": {
           "weight": 5,
           "score_pct": 0,
-          "volume_ratio20": 0.58
+          "volume_ratio20": 0.3
         },
         "new_high_health": {
           "grade": "N/A",
-          "distance_to_52w_high_pct": 10.99,
+          "distance_to_52w_high_pct": 9.29,
           "basis": "52週高値から5%超離れており、新高値局面ではない"
         },
         "fundamentals": {
@@ -854,8 +854,8 @@
           "eps_growth_ttm_pct": 50.73,
           "fcf_growth_ttm_pct": 112.05,
           "operating_margin_ttm_pct": 51.25,
-          "forward_pe": 27.79,
-          "peg_ratio": 1.2
+          "forward_pe": 28.22,
+          "peg_ratio": 1.22
         },
         "fundamental_source": "StockAnalysis / S&P Global Market Intelligence",
         "fundamental_last_updated": "Oct 29, 2026",
@@ -889,9 +889,9 @@
       },
       "signal": "SHADOW",
       "primary_source": "StockAnalysis/S&P Global Market Intelligence",
-      "shadow_source": "Yahoo Finance",
-      "shadow_close_diff_usd": 0.0,
-      "shadow_close_diff_pct": 0.0,
+      "shadow_source": "Independent close pending",
+      "shadow_close_diff_usd": null,
+      "shadow_close_diff_pct": null,
       "structural_backtest": {
         "status": "PROXY_V1",
         "ticker": "LLY",
@@ -1313,7 +1313,7 @@
           "status": "REVIEW_DUE",
           "latest_period": "2026-Q2",
           "latest_available_from": "2026-08-05",
-          "days_since_latest": 141,
+          "days_since_latest": 142,
           "review_after_days": 100,
           "review_due": true
         }
@@ -1487,36 +1487,36 @@
     {
       "ticker": "BSY",
       "name": "Bentley Systems",
-      "trade_date": "2026-12-23",
-      "close": 36.81,
-      "change_pct": -2.82,
+      "trade_date": "2026-12-24",
+      "close": 37.01,
+      "change_pct": 0.54,
       "trend": "混在",
       "macd_state": "弱気",
-      "rsi14": 31.1,
+      "rsi14": 32.6,
       "ma_state": "50MA > 200MA",
-      "ma50": 41.06,
-      "ma200": 35.46,
-      "macd": -1.1374,
-      "macd_signal": -0.6088,
+      "ma50": 41.1,
+      "ma200": 35.45,
+      "macd": -1.215,
+      "macd_signal": -0.7301,
       "levels": {
         "support20": 36.59,
         "resistance20": 43.87,
-        "ma50": 41.06,
-        "ma200": 35.46,
+        "ma50": 41.1,
+        "ma200": 35.45,
         "low52": 28.08,
         "high52": 48.17,
-        "support_distance_pct": 0.6,
-        "resistance_distance_pct": 19.18,
-        "range_position_pct": 3.0
+        "support_distance_pct": 1.15,
+        "resistance_distance_pct": 18.54,
+        "range_position_pct": 5.8
       },
       "structural_growth": {
         "ticker": "BSY",
         "status": "算定可能",
-        "score": 67.5,
+        "score": 62.5,
         "data_completeness_pct": 100,
         "required_completeness_pct": 70,
         "available_weight": 100,
-        "earned_points_on_available_axes": 67.5,
+        "earned_points_on_available_axes": 62.5,
         "axes": {
           "structural_growth_4y": {
             "weight": 20,
@@ -1567,9 +1567,9 @@
           },
           "valuation_reasonableness": {
             "weight": 10,
-            "score_pct": 100,
-            "forward_pe": 24.9,
-            "peg_ratio": 1.86
+            "score_pct": 75,
+            "forward_pe": 25.03,
+            "peg_ratio": 1.87
           },
           "price_confirmation": {
             "weight": 10,
@@ -1577,23 +1577,23 @@
           },
           "volume_confirmation": {
             "weight": 5,
-            "score_pct": 50
+            "score_pct": 0
           }
         },
         "price_confirmation": {
           "weight": 10,
           "score_pct": 50,
           "trend": "混在",
-          "distance_to_52w_high_pct": 30.86
+          "distance_to_52w_high_pct": 30.15
         },
         "volume_confirmation": {
           "weight": 5,
-          "score_pct": 50,
-          "volume_ratio20": 1.07
+          "score_pct": 0,
+          "volume_ratio20": 0.27
         },
         "new_high_health": {
           "grade": "N/A",
-          "distance_to_52w_high_pct": 30.86,
+          "distance_to_52w_high_pct": 30.15,
           "basis": "52週高値から5%超離れており、新高値局面ではない"
         },
         "fundamentals": {
@@ -1601,8 +1601,8 @@
           "eps_growth_ttm_pct": 22.36,
           "fcf_growth_ttm_pct": 6.33,
           "operating_margin_ttm_pct": 26.4,
-          "forward_pe": 24.9,
-          "peg_ratio": 1.86
+          "forward_pe": 25.03,
+          "peg_ratio": 1.87
         },
         "fundamental_source": "StockAnalysis / S&P Global Market Intelligence",
         "fundamental_last_updated": "Nov 5, 2026",
@@ -1636,9 +1636,9 @@
       },
       "signal": "SHADOW",
       "primary_source": "StockAnalysis/S&P Global Market Intelligence",
-      "shadow_source": "Yahoo Finance",
-      "shadow_close_diff_usd": 0.0,
-      "shadow_close_diff_pct": 0.0,
+      "shadow_source": "Independent close pending",
+      "shadow_close_diff_usd": null,
+      "shadow_close_diff_pct": null,
       "structural_backtest": {
         "status": "PROXY_V1",
         "ticker": "BSY",
@@ -1683,7 +1683,7 @@
         "records": [
           {
             "date": "2024-12-13",
-            "proxy_score": 60.0,
+            "proxy_score": 57.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -2.44,
@@ -1694,7 +1694,7 @@
           },
           {
             "date": "2025-01-16",
-            "proxy_score": 65.0,
+            "proxy_score": 62.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": 3.74,
@@ -1705,7 +1705,7 @@
           },
           {
             "date": "2025-02-18",
-            "proxy_score": 66.2,
+            "proxy_score": 63.7,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -11.93,
@@ -1716,7 +1716,7 @@
           },
           {
             "date": "2025-03-19",
-            "proxy_score": 61.3,
+            "proxy_score": 58.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": 2.81,
@@ -1727,7 +1727,7 @@
           },
           {
             "date": "2025-04-17",
-            "proxy_score": 65.0,
+            "proxy_score": 62.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": 11.37,
@@ -1738,7 +1738,7 @@
           },
           {
             "date": "2025-05-19",
-            "proxy_score": 68.8,
+            "proxy_score": 66.2,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": 5.45,
@@ -1749,7 +1749,7 @@
           },
           {
             "date": "2025-06-18",
-            "proxy_score": 68.8,
+            "proxy_score": 66.2,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": 14.16,
@@ -1760,7 +1760,7 @@
           },
           {
             "date": "2025-07-21",
-            "proxy_score": 70.0,
+            "proxy_score": 67.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -7.74,
@@ -1771,7 +1771,7 @@
           },
           {
             "date": "2025-08-19",
-            "proxy_score": 65.0,
+            "proxy_score": 62.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -0.88,
@@ -1782,7 +1782,7 @@
           },
           {
             "date": "2025-09-18",
-            "proxy_score": 65.0,
+            "proxy_score": 62.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -3.12,
@@ -1793,7 +1793,7 @@
           },
           {
             "date": "2025-10-17",
-            "proxy_score": 65.0,
+            "proxy_score": 62.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -18.44,
@@ -1804,7 +1804,7 @@
           },
           {
             "date": "2025-11-17",
-            "proxy_score": 63.7,
+            "proxy_score": 61.3,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -4.21,
@@ -1815,7 +1815,7 @@
           },
           {
             "date": "2025-12-17",
-            "proxy_score": 65.0,
+            "proxy_score": 62.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -4.92,
@@ -1826,7 +1826,7 @@
           },
           {
             "date": "2026-01-20",
-            "proxy_score": 61.3,
+            "proxy_score": 58.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -10.34,
@@ -1837,7 +1837,7 @@
           },
           {
             "date": "2026-02-19",
-            "proxy_score": 61.3,
+            "proxy_score": 58.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": 10.77,
@@ -1848,7 +1848,7 @@
           },
           {
             "date": "2026-03-20",
-            "proxy_score": 65.0,
+            "proxy_score": 62.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -7.53,
@@ -1859,7 +1859,7 @@
           },
           {
             "date": "2026-04-21",
-            "proxy_score": 60.0,
+            "proxy_score": 57.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -4.74,
@@ -1870,7 +1870,7 @@
           },
           {
             "date": "2026-05-20",
-            "proxy_score": 61.3,
+            "proxy_score": 58.8,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -13.41,
@@ -1881,7 +1881,7 @@
           },
           {
             "date": "2026-06-22",
-            "proxy_score": 62.5,
+            "proxy_score": 60.0,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": 3.01,
@@ -1892,7 +1892,7 @@
           },
           {
             "date": "2026-07-22",
-            "proxy_score": 60.0,
+            "proxy_score": 57.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": 22.39,
@@ -1903,7 +1903,7 @@
           },
           {
             "date": "2026-08-20",
-            "proxy_score": 66.2,
+            "proxy_score": 63.7,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -12.2,
@@ -1914,7 +1914,7 @@
           },
           {
             "date": "2026-09-21",
-            "proxy_score": 62.5,
+            "proxy_score": 60.0,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": 19.31,
@@ -1925,7 +1925,7 @@
           },
           {
             "date": "2026-10-20",
-            "proxy_score": 73.8,
+            "proxy_score": 71.2,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": 14.4,
@@ -1936,7 +1936,7 @@
           },
           {
             "date": "2026-11-18",
-            "proxy_score": 70.0,
+            "proxy_score": 67.5,
             "data_completeness_pct": 100,
             "forward_returns_pct": {
               "21d": -11.23,
@@ -2048,7 +2048,7 @@
           "status": "REVIEW_DUE",
           "latest_period": "2026-Q2",
           "latest_available_from": "2026-08-05",
-          "days_since_latest": 141,
+          "days_since_latest": 142,
           "review_after_days": 100,
           "review_due": true
         }
@@ -2222,78 +2222,78 @@
     {
       "ticker": "MSTR",
       "name": "Strategy Inc.",
-      "trade_date": "2026-12-23",
-      "close": 61.41,
-      "change_pct": -0.16,
+      "trade_date": "2026-12-24",
+      "close": 65.9,
+      "change_pct": 7.31,
       "trend": "下降",
       "macd_state": "強気",
-      "rsi14": 35.0,
+      "rsi14": 40.7,
       "ma_state": "50MA < 200MA",
-      "ma50": 101.4,
-      "ma200": 124.67,
-      "macd": -11.8651,
-      "macd_signal": -13.8095,
+      "ma50": 99.85,
+      "ma200": 124.31,
+      "macd": -10.727,
+      "macd_signal": -13.193,
       "levels": {
         "support20": 51.65,
         "resistance20": 87.41,
-        "ma50": 101.4,
-        "ma200": 124.67,
+        "ma50": 99.85,
+        "ma200": 124.31,
         "low52": 51.65,
         "high52": 197.0,
-        "support_distance_pct": 18.9,
-        "resistance_distance_pct": 42.34,
-        "range_position_pct": 27.3
+        "support_distance_pct": 27.59,
+        "resistance_distance_pct": 32.64,
+        "range_position_pct": 39.8
       },
       "structural_growth": null,
       "signal": "SHADOW",
       "primary_source": "StockAnalysis/S&P Global Market Intelligence",
-      "shadow_source": "Yahoo Finance",
-      "shadow_close_diff_usd": 0.0,
-      "shadow_close_diff_pct": 0.0
+      "shadow_source": "Independent close pending",
+      "shadow_close_diff_usd": null,
+      "shadow_close_diff_pct": null
     },
     {
       "ticker": "SOXL",
       "name": "Direxion Daily Semiconductor Bull 3X",
-      "trade_date": "2026-12-23",
-      "close": 40.05,
-      "change_pct": 4.98,
+      "trade_date": "2026-12-24",
+      "close": 38.77,
+      "change_pct": -3.2,
       "trend": "下降",
       "macd_state": "強気",
-      "rsi14": 46.1,
+      "rsi14": 45.2,
       "ma_state": "50MA < 200MA",
-      "ma50": 58.18,
-      "ma200": 121.06,
-      "macd": -4.9844,
-      "macd_signal": -7.6335,
+      "ma50": 56.74,
+      "ma200": 120.97,
+      "macd": -4.6539,
+      "macd_signal": -7.0376,
       "levels": {
-        "support20": 24.61,
+        "support20": 30.12,
         "resistance20": 48.67,
-        "ma50": 58.18,
-        "ma200": 121.06,
+        "ma50": 56.74,
+        "ma200": 120.97,
         "low52": 24.61,
         "high52": 302.0,
-        "support_distance_pct": 62.74,
-        "resistance_distance_pct": 21.52,
-        "range_position_pct": 64.2
+        "support_distance_pct": 28.72,
+        "resistance_distance_pct": 25.54,
+        "range_position_pct": 46.6
       },
       "structural_growth": null,
       "signal": "SHADOW",
       "primary_source": "StockAnalysis/S&P Global Market Intelligence",
-      "shadow_source": "Yahoo Finance",
-      "shadow_close_diff_usd": 0.0,
-      "shadow_close_diff_pct": 0.0,
+      "shadow_source": "Independent close pending",
+      "shadow_close_diff_usd": null,
+      "shadow_close_diff_pct": null,
       "soxl_stage": {
         "phase": "急落",
         "sell_stage": "撤退",
         "buy_stage": "試し買い",
         "market_alignment": {
-          "positive": 4,
-          "available": 4,
+          "positive": 1,
+          "available": 2,
           "symbols": {
-            "SOX": 1.75,
-            "SOXX": 1.79,
-            "SMH": 1.76,
-            "NASDAQ": 1.14
+            "SOX": -0.9,
+            "SOXX": null,
+            "SMH": null,
+            "NASDAQ": 0.63
           }
         },
         "high_warning": false,
@@ -2305,9 +2305,9 @@
     {
       "symbol": "SPX",
       "name": "S&P 500",
-      "trade_date": "2026-12-23",
-      "value": 7378.44,
-      "change_pct": 0.82,
+      "trade_date": "2026-12-24",
+      "value": 7430.93,
+      "change_pct": 0.71,
       "source": "Yahoo Finance",
       "history": [
         {
@@ -2385,15 +2385,19 @@
         {
           "date": "2026-12-23",
           "value": 7378.44
+        },
+        {
+          "date": "2026-12-24",
+          "value": 7430.93
         }
       ]
     },
     {
       "symbol": "NASDAQ",
       "name": "NASDAQ Composite",
-      "trade_date": "2026-12-23",
-      "value": 25028.96,
-      "change_pct": 1.14,
+      "trade_date": "2026-12-24",
+      "value": 25187.15,
+      "change_pct": 0.63,
       "source": "Yahoo Finance",
       "history": [
         {
@@ -2471,15 +2475,19 @@
         {
           "date": "2026-12-23",
           "value": 25028.96
+        },
+        {
+          "date": "2026-12-24",
+          "value": 25187.15
         }
       ]
     },
     {
       "symbol": "SOX",
       "name": "PHLX Semiconductor",
-      "trade_date": "2026-12-23",
-      "value": 9831.27,
-      "change_pct": 1.75,
+      "trade_date": "2026-12-24",
+      "value": 9743.25,
+      "change_pct": -0.9,
       "source": "Yahoo Finance",
       "history": [
         {
@@ -2557,21 +2565,21 @@
         {
           "date": "2026-12-23",
           "value": 9831.27
+        },
+        {
+          "date": "2026-12-24",
+          "value": 9743.25
         }
       ]
     },
     {
       "symbol": "VIX",
       "name": "Volatility Index",
-      "trade_date": "2026-12-23",
-      "value": 15.68,
-      "change_pct": -9.63,
+      "trade_date": "2026-12-24",
+      "value": 14.82,
+      "change_pct": -5.48,
       "source": "Yahoo Finance",
       "history": [
-        {
-          "date": "2026-11-26",
-          "value": 26.8
-        },
         {
           "date": "2026-11-27",
           "value": 23.81
@@ -2647,15 +2655,19 @@
         {
           "date": "2026-12-23",
           "value": 15.68
+        },
+        {
+          "date": "2026-12-24",
+          "value": 14.82
         }
       ]
     },
     {
       "symbol": "US10Y",
       "name": "米10年金利",
-      "trade_date": "2026-12-23",
+      "trade_date": "2026-12-24",
       "value": 5.028,
-      "change_pct": 0.34,
+      "change_pct": 0.0,
       "source": "Yahoo Finance",
       "history": [
         {
@@ -2733,300 +2745,10 @@
         {
           "date": "2026-12-23",
           "value": 5.028
-        }
-      ]
-    },
-    {
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "trade_date": "2026-12-23",
-      "value": 46998.79,
-      "change_pct": -2.05,
-      "source": "Yahoo Finance",
-      "history": [
-        {
-          "date": "2026-11-26",
-          "value": 60494.71
         },
         {
-          "date": "2026-11-27",
-          "value": 59866.37
-        },
-        {
-          "date": "2026-11-28",
-          "value": 59321.42
-        },
-        {
-          "date": "2026-11-29",
-          "value": 59959.48
-        },
-        {
-          "date": "2026-11-30",
-          "value": 59535.66
-        },
-        {
-          "date": "2026-12-01",
-          "value": 59621.58
-        },
-        {
-          "date": "2026-12-02",
-          "value": 58867.99
-        },
-        {
-          "date": "2026-12-03",
-          "value": 52760.89
-        },
-        {
-          "date": "2026-12-04",
-          "value": 45358.29
-        },
-        {
-          "date": "2026-12-05",
-          "value": 43018.34
-        },
-        {
-          "date": "2026-12-06",
-          "value": 46408.95
-        },
-        {
-          "date": "2026-12-07",
-          "value": 47403.43
-        },
-        {
-          "date": "2026-12-08",
-          "value": 47297.52
-        },
-        {
-          "date": "2026-12-09",
-          "value": 50420.13
-        },
-        {
-          "date": "2026-12-10",
-          "value": 46876.63
-        },
-        {
-          "date": "2026-12-11",
-          "value": 46930.45
-        },
-        {
-          "date": "2026-12-12",
-          "value": 47602.06
-        },
-        {
-          "date": "2026-12-13",
-          "value": 47585.77
-        },
-        {
-          "date": "2026-12-14",
-          "value": 45696.64
-        },
-        {
-          "date": "2026-12-15",
-          "value": 44234.39
-        },
-        {
-          "date": "2026-12-16",
-          "value": 43988.54
-        },
-        {
-          "date": "2026-12-17",
-          "value": 44772.54
-        },
-        {
-          "date": "2026-12-18",
-          "value": 45702.83
-        },
-        {
-          "date": "2026-12-19",
-          "value": 47046.84
-        },
-        {
-          "date": "2026-12-20",
-          "value": 46406.33
-        },
-        {
-          "date": "2026-12-21",
-          "value": 44984.32
-        },
-        {
-          "date": "2026-12-22",
-          "value": 47983.52
-        },
-        {
-          "date": "2026-12-23",
-          "value": 46998.79
-        }
-      ]
-    },
-    {
-      "symbol": "SOXX",
-      "name": "iShares Semiconductor ETF",
-      "trade_date": "2026-12-23",
-      "value": 143.13,
-      "change_pct": 1.79,
-      "source": "Yahoo Finance",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "value": 134.07
-        },
-        {
-          "date": "2026-11-30",
-          "value": 137.91
-        },
-        {
-          "date": "2026-12-01",
-          "value": 144.86
-        },
-        {
-          "date": "2026-12-02",
-          "value": 141.16
-        },
-        {
-          "date": "2026-12-03",
-          "value": 147.3
-        },
-        {
-          "date": "2026-12-04",
-          "value": 137.6
-        },
-        {
-          "date": "2026-12-07",
-          "value": 131.86
-        },
-        {
-          "date": "2026-12-08",
-          "value": 130.95
-        },
-        {
-          "date": "2026-12-09",
-          "value": 135.55
-        },
-        {
-          "date": "2026-12-10",
-          "value": 128.74
-        },
-        {
-          "date": "2026-12-11",
-          "value": 133.75
-        },
-        {
-          "date": "2026-12-14",
-          "value": 129.36
-        },
-        {
-          "date": "2026-12-15",
-          "value": 128.4
-        },
-        {
-          "date": "2026-12-16",
-          "value": 136.84
-        },
-        {
-          "date": "2026-12-17",
-          "value": 148.78
-        },
-        {
-          "date": "2026-12-18",
-          "value": 148.74
-        },
-        {
-          "date": "2026-12-21",
-          "value": 147.52
-        },
-        {
-          "date": "2026-12-22",
-          "value": 140.61
-        },
-        {
-          "date": "2026-12-23",
-          "value": 143.13
-        }
-      ]
-    },
-    {
-      "symbol": "SMH",
-      "name": "VanEck Semiconductor ETF",
-      "trade_date": "2026-12-23",
-      "value": 451.68,
-      "change_pct": 1.76,
-      "source": "Yahoo Finance",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "value": 440.06
-        },
-        {
-          "date": "2026-11-30",
-          "value": 449.22
-        },
-        {
-          "date": "2026-12-01",
-          "value": 467.13
-        },
-        {
-          "date": "2026-12-02",
-          "value": 455.42
-        },
-        {
-          "date": "2026-12-03",
-          "value": 469.17
-        },
-        {
-          "date": "2026-12-04",
-          "value": 440.79
-        },
-        {
-          "date": "2026-12-07",
-          "value": 423.32
-        },
-        {
-          "date": "2026-12-08",
-          "value": 422.91
-        },
-        {
-          "date": "2026-12-09",
-          "value": 435.76
-        },
-        {
-          "date": "2026-12-10",
-          "value": 413.49
-        },
-        {
-          "date": "2026-12-11",
-          "value": 427.03
-        },
-        {
-          "date": "2026-12-14",
-          "value": 414.88
-        },
-        {
-          "date": "2026-12-15",
-          "value": 409.58
-        },
-        {
-          "date": "2026-12-16",
-          "value": 432.29
-        },
-        {
-          "date": "2026-12-17",
-          "value": 468.28
-        },
-        {
-          "date": "2026-12-18",
-          "value": 470.61
-        },
-        {
-          "date": "2026-12-21",
-          "value": 465.93
-        },
-        {
-          "date": "2026-12-22",
-          "value": 443.85
-        },
-        {
-          "date": "2026-12-23",
-          "value": 451.68
+          "date": "2026-12-24",
+          "value": 5.028
         }
       ]
     }
