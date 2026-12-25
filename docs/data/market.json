@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2",
-  "summary": "2026-12-24 のREGULAR確定値を取得し、5銘柄のテクニカル計算を完了しました。 独立終値照合は一部確認待ちです。",
+  "summary": "2026-12-24 の確定値を維持しています。新しい米国取引日データはありません。",
   "stocks": [
     {
       "ticker": "PLTR",
@@ -154,9 +154,9 @@
       },
       "signal": "SHADOW",
       "primary_source": "StockAnalysis/S&P Global Market Intelligence",
-      "shadow_source": "Independent close pending",
-      "shadow_close_diff_usd": null,
-      "shadow_close_diff_pct": null,
+      "shadow_source": "Yahoo Finance",
+      "shadow_close_diff_usd": 0.0,
+      "shadow_close_diff_pct": 0.0,
       "structural_backtest": {
         "status": "PROXY_V1",
         "ticker": "PLTR",
@@ -164,7 +164,7 @@
         "lookahead_bias": true,
         "point_in_time_ready": false,
         "history_start": "2021-12-27",
-        "history_end": "2026-12-23",
+        "history_end": "2026-12-24",
         "observations": 50,
         "buckets": {
           "HIGH": {
@@ -889,9 +889,9 @@
       },
       "signal": "SHADOW",
       "primary_source": "StockAnalysis/S&P Global Market Intelligence",
-      "shadow_source": "Independent close pending",
-      "shadow_close_diff_usd": null,
-      "shadow_close_diff_pct": null,
+      "shadow_source": "Yahoo Finance",
+      "shadow_close_diff_usd": 0.0001,
+      "shadow_close_diff_pct": 0.0,
       "structural_backtest": {
         "status": "PROXY_V1",
         "ticker": "LLY",
@@ -899,7 +899,7 @@
         "lookahead_bias": true,
         "point_in_time_ready": false,
         "history_start": "2021-12-27",
-        "history_end": "2026-12-23",
+        "history_end": "2026-12-24",
         "observations": 50,
         "buckets": {
           "HIGH": {
@@ -1636,9 +1636,9 @@
       },
       "signal": "SHADOW",
       "primary_source": "StockAnalysis/S&P Global Market Intelligence",
-      "shadow_source": "Independent close pending",
-      "shadow_close_diff_usd": null,
-      "shadow_close_diff_pct": null,
+      "shadow_source": "Yahoo Finance",
+      "shadow_close_diff_usd": 0.0,
+      "shadow_close_diff_pct": 0.0,
       "structural_backtest": {
         "status": "PROXY_V1",
         "ticker": "BSY",
@@ -1646,7 +1646,7 @@
         "lookahead_bias": true,
         "point_in_time_ready": false,
         "history_start": "2021-12-27",
-        "history_end": "2026-12-23",
+        "history_end": "2026-12-24",
         "observations": 50,
         "buckets": {
           "HIGH": {
@@ -2247,9 +2247,9 @@
       "structural_growth": null,
       "signal": "SHADOW",
       "primary_source": "StockAnalysis/S&P Global Market Intelligence",
-      "shadow_source": "Independent close pending",
-      "shadow_close_diff_usd": null,
-      "shadow_close_diff_pct": null
+      "shadow_source": "Yahoo Finance",
+      "shadow_close_diff_usd": 0.0,
+      "shadow_close_diff_pct": 0.0
     },
     {
       "ticker": "SOXL",
@@ -2279,20 +2279,20 @@
       "structural_growth": null,
       "signal": "SHADOW",
       "primary_source": "StockAnalysis/S&P Global Market Intelligence",
-      "shadow_source": "Independent close pending",
-      "shadow_close_diff_usd": null,
-      "shadow_close_diff_pct": null,
+      "shadow_source": "Yahoo Finance",
+      "shadow_close_diff_usd": 0.0,
+      "shadow_close_diff_pct": 0.0,
       "soxl_stage": {
         "phase": "急落",
         "sell_stage": "撤退",
         "buy_stage": "試し買い",
         "market_alignment": {
           "positive": 1,
-          "available": 2,
+          "available": 4,
           "symbols": {
             "SOX": -0.9,
-            "SOXX": null,
-            "SMH": null,
+            "SOXX": -0.96,
+            "SMH": -0.67,
             "NASDAQ": 0.63
           }
         },
@@ -2749,6 +2749,186 @@
         {
           "date": "2026-12-24",
           "value": 5.028
+        }
+      ]
+    },
+    {
+      "symbol": "SOXX",
+      "name": "iShares Semiconductor ETF",
+      "trade_date": "2026-12-24",
+      "value": 141.76,
+      "change_pct": -0.96,
+      "source": "Yahoo Finance",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "value": 134.07
+        },
+        {
+          "date": "2026-11-30",
+          "value": 137.91
+        },
+        {
+          "date": "2026-12-01",
+          "value": 144.86
+        },
+        {
+          "date": "2026-12-02",
+          "value": 141.16
+        },
+        {
+          "date": "2026-12-03",
+          "value": 147.3
+        },
+        {
+          "date": "2026-12-04",
+          "value": 137.6
+        },
+        {
+          "date": "2026-12-07",
+          "value": 131.86
+        },
+        {
+          "date": "2026-12-08",
+          "value": 130.95
+        },
+        {
+          "date": "2026-12-09",
+          "value": 135.55
+        },
+        {
+          "date": "2026-12-10",
+          "value": 128.74
+        },
+        {
+          "date": "2026-12-11",
+          "value": 133.75
+        },
+        {
+          "date": "2026-12-14",
+          "value": 129.36
+        },
+        {
+          "date": "2026-12-15",
+          "value": 128.4
+        },
+        {
+          "date": "2026-12-16",
+          "value": 136.84
+        },
+        {
+          "date": "2026-12-17",
+          "value": 148.78
+        },
+        {
+          "date": "2026-12-18",
+          "value": 148.74
+        },
+        {
+          "date": "2026-12-21",
+          "value": 147.52
+        },
+        {
+          "date": "2026-12-22",
+          "value": 140.61
+        },
+        {
+          "date": "2026-12-23",
+          "value": 143.13
+        },
+        {
+          "date": "2026-12-24",
+          "value": 141.76
+        }
+      ]
+    },
+    {
+      "symbol": "SMH",
+      "name": "VanEck Semiconductor ETF",
+      "trade_date": "2026-12-24",
+      "value": 448.65,
+      "change_pct": -0.67,
+      "source": "Yahoo Finance",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "value": 440.06
+        },
+        {
+          "date": "2026-11-30",
+          "value": 449.22
+        },
+        {
+          "date": "2026-12-01",
+          "value": 467.13
+        },
+        {
+          "date": "2026-12-02",
+          "value": 455.42
+        },
+        {
+          "date": "2026-12-03",
+          "value": 469.17
+        },
+        {
+          "date": "2026-12-04",
+          "value": 440.79
+        },
+        {
+          "date": "2026-12-07",
+          "value": 423.32
+        },
+        {
+          "date": "2026-12-08",
+          "value": 422.91
+        },
+        {
+          "date": "2026-12-09",
+          "value": 435.76
+        },
+        {
+          "date": "2026-12-10",
+          "value": 413.49
+        },
+        {
+          "date": "2026-12-11",
+          "value": 427.03
+        },
+        {
+          "date": "2026-12-14",
+          "value": 414.88
+        },
+        {
+          "date": "2026-12-15",
+          "value": 409.58
+        },
+        {
+          "date": "2026-12-16",
+          "value": 432.29
+        },
+        {
+          "date": "2026-12-17",
+          "value": 468.28
+        },
+        {
+          "date": "2026-12-18",
+          "value": 470.61
+        },
+        {
+          "date": "2026-12-21",
+          "value": 465.93
+        },
+        {
+          "date": "2026-12-22",
+          "value": 443.85
+        },
+        {
+          "date": "2026-12-23",
+          "value": 451.68
+        },
+        {
+          "date": "2026-12-24",
+          "value": 448.65
         }
       ]
     }

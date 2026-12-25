@@ -2,14 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-11-15T11:16:34+09:00",
-      "us_trade_date": "2026-11-13",
-      "run_state": "NO_CHANGE",
-      "source_crosscheck": "PASS",
-      "warnings": [],
-      "errors": []
-    },
-    {
       "generated_at_jst": "2026-11-15T18:39:21+09:00",
       "us_trade_date": "2026-11-13",
       "run_state": "NO_CHANGE",
@@ -1183,6 +1175,16 @@
         "BTC: market environment value for confirmed trade date 2026-12-24 is unavailable.",
         "SOXX: market environment value for confirmed trade date 2026-12-24 is unavailable.",
         "SMH: market environment value for confirmed trade date 2026-12-24 is unavailable."
+      ],
+      "errors": []
+    },
+    {
+      "generated_at_jst": "2026-12-25T11:50:54+09:00",
+      "us_trade_date": "2026-12-24",
+      "run_state": "NO_CHANGE",
+      "source_crosscheck": "PASS",
+      "warnings": [
+        "BTC: market environment value for confirmed trade date 2026-12-24 is unavailable."
       ],
       "errors": []
     }
