@@ -2,14 +2,6 @@
   "schema_version": "0.2",
   "records": [
     {
-      "generated_at_jst": "2026-11-16T18:57:19+09:00",
-      "us_trade_date": "2026-11-13",
-      "run_state": "NO_CHANGE",
-      "source_crosscheck": "PASS",
-      "warnings": [],
-      "errors": []
-    },
-    {
       "generated_at_jst": "2026-11-17T13:05:09+09:00",
       "us_trade_date": "2026-11-16",
       "run_state": "NORMAL",
@@ -1182,6 +1174,14 @@
     },
     {
       "generated_at_jst": "2026-12-26T11:42:19+09:00",
+      "us_trade_date": "2026-12-24",
+      "run_state": "NO_CHANGE",
+      "source_crosscheck": "PASS",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "generated_at_jst": "2026-12-26T17:51:28+09:00",
       "us_trade_date": "2026-12-24",
       "run_state": "NO_CHANGE",
       "source_crosscheck": "PASS",
